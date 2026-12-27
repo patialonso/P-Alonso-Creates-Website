@@ -68,37 +68,37 @@
 @media(max-width:900px),(hover:none),(pointer:coarse){.cover-glance{display:none}.cover:hover img,.cover:focus-visible img{transform:none}}
 @media(prefers-reduced-motion:reduce){.cover-glance,.cover img{transition:none!important}}
 
-/* Refined project summaries — restrained, system-native typography and surfaces. */
+/* Refined project summaries — minimal layout using the site's own editorial typography. */
 .case-glance,.project-glance-mobile{
- --glance-system:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
- --glance-primary:#1d1d1f;--glance-secondary:#626267;--glance-rule:rgba(60,60,67,.13);
+ --glance-system:var(--sans);
+ --glance-primary:var(--green);--glance-secondary:var(--muted);--glance-rule:rgba(0,65,52,.12);
  background:#fff;color:var(--glance-primary);border:0;border-radius:20px;box-shadow:none;
  font-family:var(--glance-system);
 }
 .case-glance{padding:26px 30px 28px;margin:6px 0 32px}
-.case-glance .glance-kicker{font:600 19px/1.3 var(--glance-system);letter-spacing:-.025em;color:var(--glance-primary);margin:0 0 22px}
+.case-glance .glance-kicker{font:400 25px/1.15 var(--serif);letter-spacing:-.035em;color:var(--glance-primary);margin:0 0 22px}
 .case-glance .case-meta{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:start}
 .case-glance .case-meta>div{padding:0 20px;border-left:1px solid var(--glance-rule)}
 .case-glance .case-meta>div:first-child{padding-left:0;border-left:0}
 .case-glance .case-meta>div:last-child{padding-right:0}
 .case-glance .case-meta small,.project-glance-mobile .glance-label{font:400 12px/1.4 var(--glance-system);letter-spacing:0;text-transform:none;color:var(--glance-secondary);margin:0 0 7px}
-.case-glance .case-meta strong{font:600 clamp(14px,1.3vw,17px)/1.4 var(--glance-system);letter-spacing:-.018em;color:var(--glance-primary);overflow-wrap:break-word}
+.case-glance .case-meta strong{font:500 clamp(14px,1.3vw,16px)/1.5 var(--sans);letter-spacing:0;color:var(--glance-primary);overflow-wrap:break-word}
 .project-glance-mobile{margin:16px 0 0;overflow:hidden;border-radius:16px}
-.project-glance-mobile summary{font:500 14px/1.35 var(--glance-system);letter-spacing:-.01em;min-height:52px;padding:13px 18px;gap:12px;color:var(--glance-primary);-webkit-tap-highlight-color:transparent}
+.project-glance-mobile summary{font:400 19px/1.3 var(--serif);letter-spacing:-.015em;min-height:52px;padding:13px 18px;gap:12px;color:var(--glance-primary);-webkit-tap-highlight-color:transparent}
 .project-glance-mobile[open] summary{border-bottom:0}
-.glance-chevron{width:20px;height:20px;flex-shrink:0;color:#86868b;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.glance-chevron{width:20px;height:20px;flex-shrink:0;color:var(--muted);transition:transform .28s cubic-bezier(.2,.8,.2,1)}
 .project-glance-mobile[open] .glance-chevron{transform:rotate(180deg)}
 .project-glance-mobile .mobile-glance-grid{display:grid;grid-template-columns:1fr;gap:0;padding:0 18px}
 .project-glance-mobile .glance-fact{display:grid;grid-template-columns:minmax(90px, .75fr) minmax(0,1.25fr);gap:14px;align-items:baseline;padding:13px 0;border-top:1px solid var(--glance-rule)}
 .project-glance-mobile .glance-label{margin:0;font-size:12px}
-.project-glance-mobile .glance-fact strong{font:500 13px/1.45 var(--glance-system);letter-spacing:-.012em;color:var(--glance-primary)}
+.project-glance-mobile .glance-fact strong{font:500 13px/1.5 var(--sans);letter-spacing:0;color:var(--glance-primary)}
 .project-glance-mobile .glance-full-link{display:flex;align-items:center;justify-content:space-between;font:500 13px/1.4 var(--glance-system);margin:0 18px;padding:14px 0 16px;min-height:44px;border-top:1px solid var(--glance-rule);color:var(--green);text-decoration:none}
 .project-glance-mobile[open] .mobile-glance-grid,.project-glance-mobile[open] .glance-full-link{animation:glance-reveal .25s ease both}
 @keyframes glance-reveal{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}
 @media(min-width:651px) and (max-width:900px){.project.look .project-glance-mobile{grid-column:1/-1;margin:0}}
 @media(min-width:901px) and (hover:none),(min-width:901px) and (pointer:coarse){.project.look .project-glance-mobile{grid-column:1/-1;margin:0}}
 @media(max-width:850px){.case-glance{padding:22px 24px}.case-glance .case-meta{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:0}.case-glance .case-meta>div{padding:0 18px 16px}.case-glance .case-meta>div:nth-child(odd){padding-left:0;border-left:0}.case-glance .case-meta>div:nth-child(even){padding-right:0}.case-glance .case-meta>div:nth-child(n+3){border-top:1px solid var(--glance-rule);padding-top:16px;padding-bottom:0}}
-@media(max-width:600px){.case-glance{margin:2px 0 24px;padding:20px 19px;border-radius:18px}.case-glance .glance-kicker{font-size:17px;margin-bottom:17px}.case-glance .case-meta small{font-size:11px;margin-bottom:5px}.case-glance .case-meta strong{font-size:14px}.case-glance .case-meta>div{padding-right:12px;padding-left:12px}.project-glance-mobile{margin-top:15px}.project-glance-mobile .glance-fact{gap:10px}}
+@media(max-width:600px){.case-glance{margin:2px 0 24px;padding:20px 19px;border-radius:18px}.case-glance .glance-kicker{font-size:22px;margin-bottom:17px}.case-glance .case-meta small{font-size:11px;margin-bottom:5px}.case-glance .case-meta strong{font-size:14px}.case-glance .case-meta>div{padding-right:12px;padding-left:12px}.project-glance-mobile{margin-top:15px}.project-glance-mobile .glance-fact{gap:10px}}
 @media(prefers-reduced-motion:reduce){.project-glance-mobile .glance-chevron{transition:none}.project-glance-mobile[open] .mobile-glance-grid,.project-glance-mobile[open] .glance-full-link{animation:none}}
 
 /* Allow actual mouse/trackpad hover at any desktop viewport width.
