@@ -1,0 +1,1338 @@
+# Alonso Creates — public professional knowledge
+
+Source: https://patialonso.github.io/P-Alonso-Creates-Website/
+
+This text representation reuses the public CV and portfolio case studies. Team results are not individual achievements unless explicitly attributed. Proposed implementations, evaluation plans, targets and limitations remain distinct from implemented or measured outcomes. No film transcripts or confidential project data are included.
+
+# Patricia Alonso Muñoz — Alonso Creates
+
+Public professional portfolio. MSc Information Studies (Human–Computer Interaction) student, University of Amsterdam; BSc Data Analytics, summa cum laude. The site describes experience in digital product management, enterprise AI, analytics and UX research. As of the public CV, the KPMG SAP thesis internship is incoming, starting February 2027, not completed experience.
+
+Source: https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv
+
+the professional side
+
+## Patricia Alonso Muñoz.
+
+MSc Human–Computer Interaction student | Amsterdam, Netherlands
+Download CV PDF
+
+Summa cum laude BSc Data Analytics
+5 cities International journey
+HCI MSc | University of Amsterdam
+
+### At a glance.
+
+Data Analytics graduate (Summa Cum Laude) with international experience in digital product management, business analytics and digital innovation. I combine analytical thinking with a human-centred approach to technology.
+LinkedIn > Email >
+
+### Skills
+
+#### Analytics
+
+Power BI | Excel | SQL | R | SPSS | VBA | Google Analytics | Reporting Automation
+
+#### Product & AI
+
+Product Management | User Stories | Feature Validation | AI Evaluation | QA | Prompt Optimisation
+
+#### UX & Research
+
+Figma | Prototyping | User Research | Usability Testing | Human–AI Interaction
+
+#### Business
+
+Project Management | Stakeholder Management | Cross-Functional Collaboration
+
+#### Tools
+
+ServiceNow | Atlassian Rovo | Microsoft Copilot | Notion | Canva
+
+### Languages
+
+Spanish | Native English | Fluent
+
+### Professional experience
+
+From building digital experiences to improving enterprise AI products and supporting business transformation.
+
+KPMG | Technology & Platforms | Amsterdam, Netherlands Starting Feb 2027
+
+#### SAP Technology Consulting | MSc Thesis Intern
+
+Incoming MSc research on IT-enabled business transformation, focusing on employee technology adoption and organisational change management within SAP environments.
+
+Planned thesis: design and evaluate a practitioner-facing framework for identifying and prioritising adoption barriers.
+
+Expected to analyse business challenges and SAP-enabled solutions through consulting assignments and cross-functional business cases, while building expertise in SAP S/4HANA, ERP transformation and process optimisation.
+
+Arthrex | Munich, Germany Mar 2026 – Aug 2026
+
+#### Digital Product Management Intern, AI Technologies
+
+Enterprise AI | Product quality | Adoption analytics
+
+Supported product management for a global enterprise AI assistant, analysing user feedback, adoption and feature performance to identify opportunities for improvement.
+
+Developed AI evaluation and quality assurance processes through failure analysis, regression testing, prompt optimisation and evaluation dataset maintenance.
+
+Built Power BI reporting and adoption analytics and helped define requirements for a Databricks-based reporting architecture.
+
+Collaborated with Engineering, Product Marketing, Content Management and Analytics; created user stories, identified bugs, validated features and supported release readiness.
+
+Prototyped AI governance agents using Atlassian Rovo and Microsoft Copilot for solution guidance, agent classification and automated documentation.
+
+HP Inc. | Barcelona, Spain Apr 2024 – Apr 2025
+
+#### Business & HR Analyst
+
+60% less manual work | Global initiatives with 500+ attendees
+
+Supported global senior leadership in Large Format Printing on business planning, strategic presentations, executive visits and employee engagement initiatives.
+
+Built people analytics dashboards and automated reporting workflows, reducing manual work by 60%.
+
+Led execution of global strategy sessions, all-employee meetings and innovation bootcamps with 500+ attendees.
+
+Managed the Large Format internal site and collaborated across teams to improve information flows.
+
+Bizsolutions.tech | Charleston, USA May 2023 – Dec 2023
+
+#### Junior Developer Intern
+
+ServiceNow | JavaScript | APIs
+
+Redesigned ServiceNow Service Portals to improve usability, navigation and digital user experience.
+
+Developed custom widgets using JavaScript and ServiceNow APIs to meet specific functional requirements.
+
+Optimised service catalogue workflows to streamline service requests.
+
+### Education
+
+University of Amsterdam | Amsterdam, Netherlands Sep 2026 – Present
+
+#### MSc Information Studies | Human–Computer Interaction
+
+UAX × The Valley Business & Tech School | Madrid, Spain Oct 2025 – Apr 2026
+
+#### Master Digital Product Management (Professional Program)
+
+University of Charleston | Charleston, USA Aug 2020 – Dec 2023
+
+#### BSc Data Analytics | Summa Cum Laude
+
+Minor in Business Administration | Outstanding Student in Data Analytics.
+
+Academic & athletic scholarship | NCAA Division II Track & Field / Cross Country.
+
+### Certifications
+
+2026 IE & Stellantis Digital Skills Program
+2026 Google Project Management
+2026 SCRUM
+2025 Google UX Design
+2025 Business & Product Innovation
+2024 Intermediate SQL
+
+### Beyond work
+
+Fundación ONCE del Perro Guía | Madrid, Spain 2015–2020 | 2026–Present
+
+#### Guide dog training and socialisation
+
+International Student Organisation (GSO) | University of Charleston 2021–2023
+
+#### Board Member & Social Media Manager
+
+Back to About > Explore portfolio >
+
+
+# Look Beyond
+
+Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look
+
+Topic: Museum visitor experience
+Patricia's contribution: Research synthesis, design and evaluation (team project)
+Project status: Tested interactive prototype
+Project topics (not a claim of individual proficiency): User research; Interaction design; Prototyping; Usability testing
+
+< All projects Rijksmuseum × Q42 · 2026
+
+Case study
+
+## Look Beyond
+
+We wanted to help first-time museum visitors decide what to see without taking away their freedom to explore.
+Explore Figma >
+
+Project at a glance My contribution Research synthesis, design & evaluation
+Validation 12 usability-test participants
+Collaboration Rijksmuseum × Q42 | UvA
+Outcome Tested interactive prototype
+
+Editorial cover artwork | Original design screens are shown separately below.
+
+Explore the case The challenge Research & concept selection The design Product decisions Testing & iteration Evidence & next steps My contribution
+
+### The challenge
+
+We wanted to support first-time and non-expert visitors without turning a museum visit into a rigid, phone-led itinerary. Our team explored the museum in situ, developed personas and mapped a visitor journey to understand where digital guidance might help.
+
+Original team journey map | Ideation
+
+### Visitor research and concept selection
+
+The brief was not simply to put conversational AI into the Rijksmuseum. It was to identify when digital support genuinely adds value in front of an artwork. During an in-situ bodystorming session on 12 October 2026, the team compared a guided audio tour with role-play from two provisional visitor perspectives. The observations were exploratory, not evidence from external visitors.
+Two visitors. Two perspectives.
+
+#### Meet Pepe & Pepa.
+
+Persona introduction
+
+An introduction to the two fictional visitor personas behind Look Beyond.
+Primary persona
+
+#### Pepe
+
+A non-expert visitor who wants a starting point, stories and unexpected discoveries, but changes direction whenever something catches his eye.
+
+Secondary persona
+
+#### Pepa
+
+A more selective visitor who values engaging stories and wants to decide how long to spend with an artwork. Both personas need guidance without giving up autonomy.
+
+Pepe empathy map | Team research artefact | Click to enlarge
+
+Museum ecosystem | Physical and digital touchpoints | Click to enlarge
+
+Our Crazy Eights exercise produced four directions. The team scored guided exploration 8.7, gamified discovery 8.6, interactive storytelling 8.3 and an AI museum companion 7.5. We selected guided exploration as the core, using AI in the background rather than building another chatbot.
+Why not a fixed tour?
+In the field exercise, fixed routes meant looking at the phone for long periods and passing interesting artworks. Lanir et al. (2011) also link highly proactive guidance with reduced perceived control. Recommendations must therefore be optional and reversible.
+Why short, layered artwork information?
+Falk & Storksdieck (2005) emphasise motivation, context and prior knowledge. Kist & Moshfeghi (2026) discuss distraction in heritage interactions. We started with short contextual prompts to direct attention back to the physical artwork, with further depth available on demand.
+Why AI in the background?
+The client wanted something beyond general-purpose question answering. The concept used preferences and visitor behaviour to guide exploration rather than requiring users to formulate questions. The added value of a learned recommender over simpler rules remains untested.
+
+### Designing the museum experience
+
+Visitors answer a short preference questionnaire, receive an initial artwork suggestion and can follow recommendations or explore independently. They can return to the guided journey without reporting everything they have seen.
+
+We moved from hand-drawn screens and a Wizard-of-Oz walkthrough to an interactive high-fidelity prototype. The walkthrough surfaced the need to explain recommendations and clarify how independent exploration works.
+
+Design principle
+
+#### Guide, don't dictate.
+
+Give visitors meaningful options without taking over their attention.
+
+Paper prototype | Original deliverable
+
+High-fidelity wireframes | Original deliverable
+
+### Product decisions for the MVP
+
+MoSCoW prioritisation translated our concept into a manageable prototype. The five Must features were a suggested starting point, directions, artwork recommendations, preference updates and an adaptive journey. A dedicated Hidden Gems feature and chatbot were outside the MVP, even though discovery remained a concept goal.
+
+MoSCoW prioritisation | Team workshop | Click to enlarge
+
+Five-step happy flow and data requirements | Click to enlarge
+
+S1–S5 | What makes the experience adaptive?
+S1 captures preferences with relatable visual questions rather than art-history vocabulary; S2 confirms location and guides visitors to a starting artwork; S3 provides layered artwork interpretation; S4 offers suggestions with reasons; S5 lets visitors pause guidance, explore and resume. The prototype uses scripted recommendations, not a functional AI model.
+Plan A vs Plan B | A real technical constraint
+Beacon-based indoor localisation was initially considered. Q42 explained that the museum had removed its beacons because of maintenance requirements. The team adopted manual location confirmation instead. This reduced infrastructure dependency but introduced an interaction cost: visitors must update the app when needed.
+Wizard-of-Oz | What the first walkthrough exposed
+On 16 November, a participant interpreted recommendations as similarity to the last artwork, not accumulated preferences. Independent exploration also appeared to end the tour. We prioritised explanations for starting points and suggestions, clear pause/resume wording and avoiding recommendations for already-visited artworks.
+
+Wizard-of-Oz observations and prioritised fixes | Click to enlarge
+
+### Usability testing and iteration
+
+12 participants in remote Maze testing
+9/12 frequently deviated from their initial plan
+12/12 returned to the guided journey in task 6
+
+Two tasks had misclick rates above 40%: preference selection and following an artwork recommendation. The findings shifted our emphasis from difficulty choosing artworks to support for spontaneous exploration.
+01
+
+#### Make exploration clearer.
+
+Clarified the independent exploration wording.
+
+02
+
+#### Reduce check-in friction.
+
+Made the registration of visited artworks optional.
+
+03
+
+#### Offer depth on demand.
+
+Added access to more detailed artwork information.
+
+### What changed after testing
+
+The remote, unmoderated Maze study (1–3 December 2026) included 12 non-expert visitors aged 20–40, recruited through convenience sampling. A pre-test questionnaire, nine scenario-based tasks and post-test questions captured behavioural friction and perceptions. This method made early testing feasible, but did not observe actual museum navigation.
+
+Evidence Interpretation Design response
+
+9/12 found choosing artworks easy; 9/12 often deviated Initial uncertainty was less universal than expected; spontaneous exploration mattered Reframe guidance around flexibility
+
+T1: 6/12 completed without a detour; rating 4.3/5 Positive self-report hid interaction friction Improve multi-select and onboarding clarity
+
+T4: 3/12 did not go directly to the recommendation Recommendation navigation and reasoning needed work Clarify why an artwork is suggested
+
+T5: 10/12 found independent exploration immediately; T6: all 12 resumed in ~9 s Pause/resume was usable for most, but wording still caused confusion Clarify independent exploration wording
+
+T7: 93 s on average; 4/12 ended outside the check-in flow Manual reporting can interrupt the visit Make artwork registration optional
+
+8/12 thought artwork information was too short Minimalism alone is not enough Add deeper information on demand
+
+T1 and T4 had misclick rates above 40%; other tasks were at or below 25%. A numerical cut-off had not been predefined, so these are observed differences, not a preregistered success threshold.
+
+Impact–effort prioritisation | Iteration planning | Click to enlarge
+What remains to be tested?
+Connect to reliable museum collection data and implement recommendations. Test their relevance, real physical wayfinding, and willingness to update location in the museum; then repeat usability testing to assess whether the revised flows reduce friction. No deployment or improved visitor engagement is claimed.
+Inclusion and ethics
+The sample excluded children, older visitors and Amsterdam residents; smartphone access and support for visually impaired visitors remain limitations. Visit histories may expose behaviour or steer visitors toward particular art. Optional guidance, official artwork sources and limited tracking help reduce these risks; preference-data control remains a next step.
+
+### My contribution
+
+My documented contribution included synthesising the bodystorming insights with Roos, creating the empathy maps and ecosystem map, contributing to the journey and concept sketches, methodology, analysis, visualisation, report writing and project administration. I also submitted the ethics compliance form. The concept, prototype and evaluation were team work.
+
+Project sources: Look Beyond — Ideation Deliverable (20 October 2026), sections 1–9 and appendix; Look Beyond — Prototyping Deliverable (December 2026), sections 1–9 and evidence appendix. Research and testing artefacts are from the team deliverables. Participant-level data are not republished here.
+
+Scope: academic team prototype, not a deployed Rijksmuseum feature. Recommendations were scripted; technical feasibility and in-museum behaviour remain to be tested. The sample was convenience-recruited and testing was remote.
+
+< All projects Next project | ECHO >
+
+
+---
+
+# ECHO
+
+Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo
+
+Topic: Multimodal environmental awareness
+Patricia's contribution: Team project; individual hardware and machine-learning responsibilities are not separately attributed in the overview
+Project status: Working hardware–software playback prototype; exploratory human experiments and held-out model tests
+Project topics (not a claim of individual proficiency): Multimodal interaction; Applied machine learning; Prototyping; Human evaluation
+
+< All projects Interactive Systems · UvA · 2026
+
+Multimodal environmental awareness
+
+## ECHO
+
+For our Interactive Systems project, we explored how vibration and spoken feedback could help an engineer working alongside robots in a dark lava tube. We built a physical prototype, trained a classifier and tested how people interpreted the signals.
+View GitHub repository >
+
+Project at a glance Context Interactive Systems · MSc HCI · UvA
+Focus Multimodal interaction & applied machine learning
+Evaluation Two exploratory human experiments + held-out model tests
+Outcome Working hardware–software playback prototype
+
+ECHO ECHO
+
+Portfolio cover composed from original presentation artwork · Speculative wearable concept, not the built suit.
+Explore the case Mission & challenge Research & design pivot Hardware & interaction Machine learning Model evaluation Human experiments Reflection & future work
+
+### The mission and the design challenge
+
+Original 10-second mission introduction · AI-generated scenario film (Google Gemini)
+
+The project imagines an engineer named Marta working alongside robots inside a lava tube on a fictional planet, ECHO, in 2187. Her eyes and hands are occupied inspecting the site. How can she notice a change in her surroundings without constantly diverting her attention?
+
+We explored whether raw vibration could provide an additional channel of environmental information, supplemented by machine-generated interpretation.
+
+Original scenario postcard · Group 9 · Click to enlarge
+
+This is a speculative HCI research prototype, not an actual space mission, operational spacesuit or certified safety device.
+
+### Designing for low visibility
+
+Our initial proposal focused on visual impairment. An exploratory interview with a person with visual impairment challenged the assumption that adding information necessarily improves accessibility. Excessive spoken feedback can itself be distracting, and meaningful accessibility work requires ongoing participation by intended users.
+Where we started
+
+#### Vibration as a replacement.
+
+Could an astronaut use environmental vibrations instead of vision?
+
+Where we landed
+
+#### Vibration as a supplement.
+
+Low-visibility work became the target scenario. Vision, audio and displays remain available as complementary modalities.
+
+#### Stay quiet by default
+
+Filter information rather than constantly announcing events.
+
+#### Preserve the signal
+
+Let the wearer feel the original vibration rather than only receiving a predicted label.
+
+#### Calibrate trust
+
+Communicate meaningful uncertainty rather than encouraging blind reliance on an automated interpretation.
+
+Design insights from a single exploratory interview, not validation of accessibility for a specific population. The intended real-world wearer was not tested.
+
+### The physical prototype
+
+The working demonstrator
+
+#### One signal. Two ways to understand it.
+
+01 Select
+A facilitator chooses one or two prerecorded events.
+
+02 Feel
+A Bluetooth amplifier drives a surface exciter.
+
+03 Analyse
+Random Forest classifies the same recording.
+
+04 Interpret
+Up to two semantic labels appear in the HUD and are spoken.
+
+READY → VIBRATION → ANALYZING → RESULT
+
+The actual demonstrator uses a laptop, Wuzhi Bluetooth amplifier and a surface exciter placed at the mastoid. The Python/Flask application controls playback, processes the signal and coordinates the browser HUD and macOS speech output. Facilitator controls are for testing, not the intended hands-free astronaut interaction.
+
+Physical playback prototype · Original equipment diagram · Click to enlarge
+
+Speculative helmet concept · AI-generated · Click to enlarge
+
+Speculative boot and sensor concept · AI-generated · Click to enlarge
+
+Live sensing, a calibrated wearable transducer, robot positional data and a flight-ready suit were not implemented. The helmet and boot illustrations are future concepts, not photographs of the built prototype.
+
+### Multi-label event classification
+
+A single-label classifier could identify only one event at a time. In the revised prototype, the team expanded the dataset and implemented a multi-label Random Forest to identify up to two simultaneous events. This better reflects a scenario where robots and people move while an impact or tremor occurs.
+5 mission-relevant event classes
+228 engineered signal features
+650 trees in the selected model
+
+Human movement Impact Machine activity Machine fault Ground movement
+Signal processing
+
+#### Extract informative patterns.
+
+Resample to 8 kHz, split into one-second windows with 0.5-second overlap, and derive time-domain, spectral and MFCC features.
+
+Model selection
+
+#### Allow overlapping labels.
+
+Compare candidate multi-label Random Forest configurations using validation data, then refit the selected model with train and validation files. Use class-specific decision thresholds.
+
+The final saved report separates WAV files into train, validation and test splits. Related physical sources can still appear in different splits, so this is not proof of generalisation to unseen sources. Synthetic mixtures combine held-out parent recordings and are not independent real-world events.
+
+### Model evaluation
+
+Held-out individual WAV clips · n = 12 98.2 %
+Macro F1
+
+91.7% exact match · 96.0% micro F1
+
+Synthetic two-event mixtures · n = 1,200 95.5 %
+Macro F1
+
+90.1% exact match · 95.6% micro F1
+
+Exact match requires the entire predicted label set to be correct. Macro F1 gives each class equal weight, which is useful when comparing performance across different events. The final presentation highlights the 90.1% two-event exact-match result; the full archived report also records the F1 scores shown here.
+
+#### Two-event performance by class
+
+Human movement
+96.6%
+Machine activity
+96.7%
+Machine fault
+94.5%
+Ground movement
+96.0%
+Impact
+93.8%
+
+These figures are from the final saved evaluation report, not measurements of astronaut performance or operational reliability. The individual test set is small, synthetic mixtures reuse parent WAVs, and audio recordings are proxies for transmitted vibration. No calibrated safety-critical confidence estimates are claimed.
+Inspect evaluation report >
+
+### Human experiments and trust
+
+Experiment 01
+
+#### Raw vibration
+
+Participants tried to identify environmental events from vibration. Familiar knocks, footsteps and glass were more recognisable; subtle machine faults and ground tremors could feel harmless.
+
+Experiment 02
+
+#### Human judgement vs. automation
+
+A trained tester compared felt signals against moderator-provided labels, including deliberately incorrect classifications. This was a simulated automation study, separate from the classifier evaluation.
+
+Original 22-second experiment illustration · Moderator-led test · Claude-assisted diagram
+2 / 3 deliberately wrong labels detected
+9 / 20 correct labels rejected
+1 tester in experiment 2
+
+The second experiment revealed a trade-off: raw vibration could help a person question a wrong interpretation, but correct classifications were sometimes doubted too. The design therefore retains the raw signal and proposes meaningful confidence communication for semantic feedback. Confidence framing itself still needs validation.
+
+The final slides report 2 of 3 incorrect labels caught and 9 of 20 correct labels rejected. We retain those reported denominators rather than implying all trials were accounted for. Sound leakage through the room also prevented a purely tactile interpretation of the results.
+
+### Limitations and future work
+
+The most important outcome was not a particular accuracy figure. It was recognising the limitations of replacing human judgement with a machine-generated interpretation. Vibration offers an immediate signal, while semantic feedback can help explain harder-to-recognise events. Together they create an opportunity for trust calibration, not an automatic guarantee of safety.
+01 · Sensing
+
+#### Test real transmitted vibration.
+
+Collect new sensor data across materials, distances and environments, with independent physical-source splits.
+
+02 · Evaluation
+
+#### Reduce experimental confounds.
+
+Calibrate vibration intensity, control audible leakage, recruit more participants and compare feedback modalities systematically.
+
+03 · Human control
+
+#### Handle uncertainty responsibly.
+
+Test calibrated uncertainty, replay and abstention, and investigate how alerts compete with the wearer's own movements and other tasks.
+
+04 · Deployment
+
+#### Separate proof of concept from safety.
+
+Measure latency, reliability and false alarms; validate sensing, thresholds and fail-safe behaviour before any operational application.
+
+Team project: Group 9 — Bob Verniers, Ekin Atay, Miral Adil Khalil and Patricia Alonso Muñoz, University of Amsterdam, 2026. Individual responsibilities are not separately attributed. Sources: final ECHO presentation, slides 3–10 and 15–19; archived training report; repository README and technical notes. Research inspiration includes VibroLink (Vega & Strohmeier, 2025), Bakke & Fairburn (2019), and Yau et al. (2009). Cover composition uses original presentation cave imagery and Canva AI helmet/boot concepts; mission film uses Google Gemini; experiment diagram uses Claude. AI-assisted development and documentation are disclosed in the repository. The public repository contains source code and evaluation report; the trained model and original recording library are not currently present, so the exact demo cannot be reproduced from the public files alone.
+Explore GitHub repository > Read technical notes >
+
+< All projects Next project | Tempo >
+
+
+---
+
+# Tempo
+
+Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo
+
+Topic: Running analytics and information organisation
+Patricia's contribution: Website design, personas and report review (team project)
+Project status: Working website and semantic model; four persona use cases
+Project topics (not a claim of individual proficiency): Information architecture; Data visualisation; Ontology; RDF; Machine learning
+
+< All projects Running analytics · 2026
+
+Case study
+
+## Tempo
+
+As a runner with a background in data analytics, I was particularly excited about this project. Our team built a website that presents the same running data differently depending on who is using it.
+Open live Tempo website > Explore Figma > View GitHub repository >
+
+Project at a glance My contribution Website design, personas & report review
+Evaluation Four persona use cases
+Context Information Organisation | UvA
+Outcome Working website & semantic model
+
+Editorial cover artwork | Explore the actual interface via the live website.
+
+Explore the case The challenge Data & users The interface Information architecture Data and design Ontology & semantics Machine learning Evaluation & contribution
+
+### The challenge
+
+Sports trackers produce large volumes of data, but collecting more information does not automatically make it useful. Our challenge was to organise a single resource collection so different people could retrieve, interpret and act on the information relevant to their goals. Tempo is not four independent dashboards: it is one organising system, with two workspaces and four distinct perspectives.
+Runner workspace
+
+#### Understand your training.
+
+Basic and advanced perspectives, running profiles, activity history and weekly consistency.
+
+Professional workspace
+
+#### See the bigger picture.
+
+Organise athletes and compare training patterns for coaching and medical monitoring.
+
+### Data and user needs
+
+69,992 running workouts after filtering
+640 athletes with at least ten runs
+3 levels: athlete, workout, time series
+
+The Endomondo FitRec collection originally contained more than 250,000 activity records. The team retained only running activities and athletes with at least ten recorded runs, leaving a 1.8 GB JSON subset. The underlying data includes timestamps, heart rate, GPS and altitude. Speed is derived from successive GPS coordinates using haversine distance rather than relying on an unreliable source speed field.
+Explore the four perspectives
+
+#### Same data. Different questions.
+
+Information needs, not four separate products.
+01 | Lisa Beginner runner 02 | Mark Experienced runner 03 | Sophie Coach 04 | Dr. Ahmed Sports physician
+Runner | Basic
+
+#### Am I becoming more consistent?
+
+Lisa needs to understand her running behaviour without having to interpret advanced metrics.
+
+Information selected
+Weekly goal progress, calendar, essential statistics, textual activity summary and run-focus label.
+Design trade-off
+Simple, interpretable representations before complex physiological analysis. New athletes need ten runs for the current model to label their pattern.
+
+Mark uses Advanced for pace and HR response; Sophie and Dr. Ahmed share Professional, interpreting collective and individual records for coaching and physiological monitoring respectively.
+Glushko’s six questions | An organising system, not just a dashboard
+What: workouts, athletes and telemetry. Why: make records comparable and actionable. How much: derived features and coarse labels, with detail on demand. When: capture at recording, clean and label on ingestion, reorganise at interaction. By whom: athletes, devices, curators, team and algorithms. Where: sensor, processing environment, GitHub-hosted resources and browser.
+Data bias and privacy
+The original dataset is over 90% male and 84% European, including 22% from Denmark. This limits generalisation of physiological comparisons and may bias benchmarks. GPS combined with demographic information may also permit re-identification; avoid treating anonymisation as absolute or displaying personal routes unnecessarily.
+
+### The three interface views
+
+Tempo organises one collection through two workspaces and three interface views. The distinction is based on information needs, not a classification of people into fixed types.
+
+Workspace 01
+
+#### Runner
+
+Explore your own training data.
+
+View 01
+
+##### Basic
+
+Understand habits, consistency and progress with essential statistics, a calendar and plain-language summaries.
+
+↔ User toggle
+View 02
+
+##### Advanced
+
+Investigate pace, heart-rate response, efficiency, intensity and individual sessions in greater depth.
+
+Why a toggle? Research shows that runners’ information needs evolve with experience, goals and circumstances. The dataset cannot reliably identify expertise, so users choose their view rather than being assigned one (Karahanoğlu et al., 2021; McGrenere et al., 2007).
+
+Workspace 02 | View 03
+
+#### Professional
+
+Review other athletes’ data through one shared interface.
+
+Coach’s perspective
+
+##### Performance & consistency
+
+Training volume, compliance and individual sessions.
+
+Physician’s perspective
+
+##### Physiological response
+
+Heart-rate response, intensity and possible strain.
+
+Why one view? Both professionals retrieve the same underlying records and move from collective patterns to individual workouts. Their objectives and professional judgement differ, not the information architecture (Bourdon et al., 2017; Timmerman et al., 2024).
+
+Explore all three views in Tempo >
+
+The live academic website uses historical data. The physician's use case is only partially supported because contextual and clinical information is missing.
+
+### Information architecture
+
+The information architecture follows Shneiderman’s overview-first, zoom and filter, then details-on-demand principle. Users move through the collection from athlete-level summaries to workouts and time-series observations, choosing the information relevant to their task.
+Overview
+Weekly totals, running profile and collective patterns.
+
+Filter
+Run focus, time, distance, duration and athlete grouping.
+
+Inspect
+Individual workout timeline, splits, heart rate and elevation.
+
+Context
+Adjust heart-rate maximum, training zones and training status.
+
+Why user-controlled Basic and Advanced views?
+Karahanoğlu et al. (2021) discuss changing information needs among runners. McGrenere et al. (2007) inform the adaptable interface: changing a view should be the user’s choice, not a model’s judgement of their experience.
+Why these charts and metrics?
+Text summaries help novice self-trackers interpret activity; bar charts support magnitude comparison and calendars make consistency visible. Advanced views connect external workload with internal physiological response using heart rate at comparable speeds, beats per kilometre, cardiac drift and zone distribution. Shared time axes help compare pace, heart rate and altitude.
+Why a shared professional workspace?
+Both coaches and clinicians need collective and individual monitoring. A shared architecture avoids duplicating the underlying information structure, while professional judgement determines interpretation. Grouping and filtering let users move from a cohort to a specific athlete and run.
+Why editable heart-rate zones?
+An estimated maximum heart rate may differ from measured values. Users can enter their own maximum and zones rather than treating a population formula as a personalised physiological truth.
+
+Figure 1 | Website sitemap | Redrawn from the final team report, Appendix, p. 8. Click to enlarge.
+
+### From activity records to insights
+
+01
+
+#### Organise
+
+Structure historical activity records into profiles, sessions and time-based views.
+
+02
+
+#### Identify patterns
+
+Use training characteristics to group and describe workouts.
+
+03
+
+#### Communicate
+
+Present patterns through charts, summaries and different levels of detail.
+
+### Ontology and semantic model
+
+Tempo’s ontology v2.0 models observations, derived measures and machine-generated labels. Rather than inventing all concepts from scratch, it reuses and links existing semantic standards. The ontology is documented in the project report and published at the team’s ontology URL.
+Explore the published ontology > View repository >
+SOSA
+
+#### Observations
+
+Heart rate, speed and altitude are observable properties; telemetry points are represented as observation collections.
+
+PACO
+
+#### Interoperability
+
+Duration and distance link to the Physical Activity Ontology using rdfs:seeAlso, supporting connections to clinical activity data.
+
+QUDT + XSD
+
+#### Meaningful measurements
+
+QUDT specifies units (km/h, beats/minute, metres); XSD specifies data types. Numeric values alone are insufficient to establish meaning.
+
+Tempo vocabulary
+
+#### RunFocus & RunningPattern
+
+Two controlled classes represent run-level focus and athlete-level patterns. Derived metrics include beats/km, cardiac drift, zone shares and training load.
+
+A semantic decision: removing an inappropriate mapping
+Version 1 linked Recovery, Steady and Intensive run intensity categories to PACO Low, Moderate and Vigorous. Version 2 removed the mapping: absolute heart-rate thresholds and self-reported questionnaire intensity are not equivalent. The ontology also records whether zone shares are measured or estimated.
+Why an ontology at all?
+A controlled vocabulary gives the interface consistent meanings for generated labels and data properties. Explicit relationships and units allow other systems to interpret measurements more reliably than ad hoc dashboard labels. The following machine-learning output is consumed by both the website and ontology.
+
+Figure 2 | Original ontology schema | Final team report, Appendix, p. 8. Click to enlarge.
+
+### Machine learning
+
+Prepare
+Filter running workouts; derive GPS speed, clip at 40 km/h.
+
+Engineer
+11 run features; 13 athlete-level aggregates.
+
+Standardise
+Drop invalid rows, clip outliers at 1st–99th percentiles and scale features.
+
+Cluster
+Compare k = 2–10 via inertia and silhouette; choose k = 2 at both levels.
+
+Run-level features include distance, duration, speed, heart rate, speed variation, split ratio, slow stretches and cardiac drift. Athlete aggregates include runs per week, longer-run distance, aerobic efficiency and pacing measures. Cluster descriptions derive from feature profiles, not ground-truth labels; PCA was used for visualisation only.
+RunFocus | 69,992 runs Continuous · 56,722 (81%) Stop-and-go · 13,270 (19%)
+
+RunningPattern | 638 labelled athletes Efficient & consistent · 368 (58%) Fast starter / developing · 270 (42%)
+
+Two athletes were excluded from athlete-level clustering because of missing or invalid features. These descriptive clusters are not coaching prescriptions or diagnoses. The report describes a labelled JSON output shared by the website and ontology.
+Second ML method | Detecting interval runs
+The final report documents a three-state Hidden Markov Model for segmenting fast, normal and slow stretches of normalised speed and a two-component Gaussian Mixture Model for classifying runs with at least two repetitions. It tagged 6,321 runs (9.0%), with 99.5–99.6% agreement across refits. This is stability, not ground-truth classification accuracy.
+Why two clusters?
+The team initially explored finer clusterings (five run clusters and three athlete clusters). Elbow and silhouette comparisons supported two at each level, making categories simpler to interpret. Naming used the most distinctive standardised feature deviations. A compact vocabulary trades fine granularity for interpretability.
+
+Figure 3 | Selecting the number of clusters | Final team report, Appendix, p. 8. Click to enlarge.
+
+Figure 4 | Comparing the cluster profiles | Final team report, Appendix, p. 8. Click to enlarge.
+
+Figure 5 | Interval detection examples | Final team report, Appendix, p. 8. Click to enlarge.
+
+### Evaluation and my contribution
+
+The team evaluated the website against the four use cases in the final report, not through an external user study. Lisa's need for accessible habit summaries, Mark's need to relate pace and heart rate, and Sophie's need to review group consistency are supported. Dr. Ahmed's use case is only partially supported: physiological measurements lack clinical context.
+Use-case evaluation | adapted from Table 1, final report, p. 5
+Perspective Information need Support and remaining gap
+
+Lisa | Basic Understand consistency and run characteristics Goal progress, calendar, summary and run-focus label. Pattern labels require ten runs and do not update dynamically.
+
+Mark | Advanced Relate pace to physiological response; inspect sessions Drift, HR zones, beats/km, linked timeline and splits. No side-by-side workout comparison; zone estimates not individually validated.
+
+Sophie | Professional Review group compliance before a session Group views, filters and activity lists; professional relationships are simulated.
+
+Dr. Ahmed | Professional Look for signs of excessive strain Partial support: HR deviation, drift and detailed records. Missing recovery, prescriptions and context preclude medical judgement.
+
+What the system does not do
+Tempo is a static website using historical data, not a live coaching or medical platform. It has no real user accounts, live uploads, comments or notifications. The interval label appears on the website but is not yet represented in the ontology. The male- and Europe-skewed dataset and GPS-derived speed limit generalisability; the system has not been validated with real users.
+Why the semantic gap matters
+Clustering discovers statistical patterns, not the athlete's intentions. A stop-and-go label cannot reveal whether a runner deliberately performed intervals, stopped at traffic lights or slowed for another reason. A smaller vocabulary makes interpretation more accessible but sacrifices nuance. We chose to present labels as descriptions, not prescriptions.
+
+My contribution: Report template, introduction, persona refinement, website design, cross-review of project components and final report review, as documented in the final report's individual contributions (p. 8). Ontology, machine learning and development are credited to the team members responsible; I present them here as part of our shared organising system.
+
+Primary source: van Duijn, Vis, Werkhoven & Alonso Muñoz (2026), Organizing Running Data: An Information Organisation Website Using Endomondo , final Information Organisation group deliverable, University of Amsterdam. Sections 1–8 and Appendix A–C. Research rationale includes Glushko (2016), Shneiderman (1996), Karahanoğlu et al. (2021), McGrenere et al. (2007), Rapp & Cena (2016), and Ni et al. (2019). The live website, repository and ontology are linked above; their current contents were not independently accessible during this revision.
+
+Scope: academic team project using historical Endomondo data. Dashboard values are examples, not personal performance claims. The ontology and model details are documented in the team sources; the live code could not be independently inspected.
+
+< All projects Next project | UniFind >
+
+
+---
+
+# UniFind
+
+Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind
+
+Topic: Conversational university discovery
+Patricia's contribution: Team design proposal
+Project status: Interactive Figma prototype; evaluation and technical architecture proposed, not implemented
+Project topics (not a claim of individual proficiency): Human–AI interaction; Explainable AI; Interaction design; User autonomy
+
+< All projects Human–AI interaction · 2026
+
+Case study
+
+## UniFind
+
+We designed a conversational university search tool that considers what students want from their university experience and explains its recommendations.
+Explore Figma >
+
+Project at a glance Contribution Team design proposal
+Evaluation Proposed evaluation plan
+Focus Explainable AI & user autonomy
+Outcome Interactive Figma prototype
+
+Editorial cover artwork | Original design screens are shown separately below.
+
+Explore the case The challenge Research & scope The interaction Proposed architecture Explainable AI XAI & contestability Ethics & safeguards Proposed evaluation Evaluation plan
+
+### The university search problem
+
+International applicants navigate unfamiliar institutions, terminology and requirements. Our initial idea was a companion for the entire admissions process; we narrowed the concept to exploration and discovery, where a focused recommendation experience could help students understand their options.
+
+### Research and project scope
+
+The team identified a gap in traditional university search platforms: they organise objective information well, but usually require students to know their criteria in advance. International applicants may not know which US institutions or campus characteristics to explore. UniFind aims to help them articulate both instrumental factors (tuition, location, programme, transport) and experiential factors (social environment, extracurricular activities and student communities).
+Target persona
+
+#### Marta | International applicant
+
+A prospective student exploring US universities, with interests in communications and sports and preferences for an active social life and walkable surroundings.
+
+Product scope
+
+#### Explore, not apply
+
+The initial proposal covered deadlines, documents and application feedback. We narrowed it to discovery because additional AI-assisted decisions would introduce distinct implementation and ethical challenges.
+
+Why not just a general chatbot?
+Unstructured conversations rely on users knowing what to ask. General AI may reinforce existing assumptions or overlook criteria. A semi-structured interview introduces relevant factors while allowing students to introduce their own priorities.
+Why not just a filter-based search?
+Fixed filters require users to articulate preferences up front. Natural-language conversation can surface subjective expectations and clarify them. Conventional comparison and bookmarking controls remain useful because these tasks need persistent visual representations.
+Why three recommendations at a time?
+Research on choice difficulty (Bollen et al., 2010) informed a small shortlist to reduce overwhelm. Students can request more. Three is a design hypothesis, not a proven optimal number.
+
+### The conversational interaction
+
+01 | Understand
+
+02 | Recommend
+
+03 | Explain
+
+04 | Compare
+
+#### Understand
+
+Collect and confirm preferences through conversation.
+
+#### Recommend
+
+Suggest institutions aligned with the user's priorities.
+
+#### Explain
+
+Show reasoning, preference alignment and source reliability.
+
+#### Refine
+
+Let students compare options, adjust preferences or challenge information.
+
+### Proposed system architecture
+
+Gather
+Text or voice via an LLM API; optional Whisper and text-to-speech.
+
+Structure
+Extract preferences, ask clarifying questions and confirm the summary.
+
+Retrieve & rank
+PostgreSQL institutional data; content-based matching, optional web search.
+
+Explain
+Show evidence, preference alignment, uncertainty and controls.
+
+The proposed stack includes Scrapy and Beautiful Soup for retrieval, Pandas for processing, PostgreSQL for storage, and scikit-learn / Sentence Transformers for content-based matching, particularly subjective experiential factors. IPEDS and official university websites would provide instrumental information; university communities could provide experiential context where authorised. A web search API could supplement missing data.
+Why separate the recommender and LLM?
+The LLM is proposed for preference elicitation and conversational explanation. A separate content-based recommendation layer is intended to make matching more consistent and easier to inspect than unconstrained LLM-generated recommendations. This is a proposed architecture, not a deployed system.
+The two black boxes problem
+The user cannot fully see how the model interprets their preferences; the designer cannot fully know the user’s mental schema. Confirmable preference summaries and follow-up questions create a shared understanding and a means of correcting misinterpretation.
+Information quality is a design constraint
+Official information, verified third-party data and subjective student experiences must be differentiated. Less available information should not be treated as evidence of poor fit. Information freshness and source provenance need to be visible.
+
+### Explaining recommendations
+
+University recommendations can shape consequential decisions. UniFind is designed around appropriate trust: communicating uncertainty, making recommendation reasons visible and enabling users to question or correct the system.
+
+Official sources and information freshness are essential. Matching is intended to support exploration, not predict admission.
+
+Human–AI design principle
+
+#### Support decisions. Don't make them.
+
+Give students the information and control to decide for themselves.
+
+### Challenging AI recommendations
+
+Transparency
+
+#### Where did this come from?
+
+See sources distinguishes official university information, verified third-party information and subjective social experience. Students can inspect the basis of a claim.
+
+Explainability
+
+#### Why this university?
+
+Preference-alignment indicators explain the factors that contributed to a recommendation. Match alignment is distinct from the reliability of the underlying information.
+
+Contestability
+
+#### What if the AI is wrong?
+
+Ask AI why, report inaccurate information, provide feedback and change preferences. A recommendation is revisable rather than a final answer.
+
+Human oversight
+
+#### Who resolves a dispute?
+
+The design proposes a review workflow with submitted, under review, confirmed and corrected / not confirmed states. A verified correction would be communicated with its potential effect on the shortlist.
+
+Why not only a disclaimer or confidence score?
+Lee & See (2004) motivate calibrated trust. A generic warning cannot identify which claim may be wrong, while a confidence score can be mistaken for accuracy. The proposed design separates fit from source reliability and gives users reasons and controls (Amershi et al., 2019, G11).
+How correction changes the interaction
+If Marta disputes the social environment, the system acknowledges the issue, updates the interpretation of her preference, shows what changed, and offers alternatives. This follows the principle of conveying the consequences of user actions (Amershi et al., 2019, G16). A human review is proposed for factual disputes.
+Why not counterfactual explanations alone?
+Counterfactuals could show how a different preference changes rankings (Wachter et al., 2018), but do not by themselves resolve unreliable institutional data. Human review and editable preferences address distinct kinds of error.
+
+### Ethics and safeguards
+
+Risk 01
+
+#### Overreliance
+
+A high match may look like a guaranteed fit. Make uncertainty and sources visible; match is not an admission probability.
+
+Risk 02
+
+#### Popularity and coverage bias
+
+Institutions with more online information may be overrepresented. Distinguish missing information from lack of suitability.
+
+Risk 03
+
+#### Preference shaping
+
+AI questions may make some criteria salient and influence choices. Balance objective and experiential factors and allow users to add or reject priorities.
+
+Risk 04
+
+#### Privacy and autonomy
+
+Students may share sensitive information. The design requirements include managing saved preferences and deleting conversation history, plus control over shortlists and final decisions.
+
+### Evaluating the interaction
+
+A future evaluation would examine preference understanding, recommendation relevance, the clarity of explanations, source verification and the ability to challenge or refine results.
+
+### Proposed evaluation methods
+
+Requirement Proposed test Evidence to collect
+
+Preference understanding Compare self-reported priorities with extracted preferences Correctness, omitted factors, corrections
+
+Honesty and transparency Give participants missing or uncertain information and inspect explanations Recognition of uncertainty, source checks, interpretation of match scores
+
+User autonomy and privacy Ask users to change preferences, challenge a result and manage saved data Task success, errors and perceived control
+
+Usability | ISO 9241-11 Scenario tasks with prospective international students Effectiveness, time / interactions, satisfaction and perceived relevance
+
+Value after launch Compare against a conventional filtering interface; collect optional feedback New universities discovered, perceived personalisation, breadth of discovery and perceived control
+
+The evaluation proposal distinguishes pre-launch testing of AI behaviour and interface usability from post-launch impact. Potential impacts include better-informed discussions with family, exposure to previously unknown communities and wider institutional discovery. These are intended outcomes, not empirical findings.
+
+Project source: Design Proposal: UniFind — an AI-assisted university matching platform for international aspirants (Patricia Alonso Muñoz, Ágnes Magyary and Andrei Šarapov, December 2026 report source). Research foundations include Amershi et al. (2019), Lee & See (2004), Alfrink et al. (2023), Lyons et al. (2021), Bollen et al. (2010), and ISO 9241-11. The Figma prototype is linked above. Individual contributions are not separately attributed until confirmed.
+
+Scope: academic team design proposal and interactive Figma prototype. Prototype match values and university information are illustrative. No live recommendation model or measured evaluation outcomes are claimed.
+
+< All projects Next project | WildWithin >
+
+
+---
+
+# WildWithin
+
+Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin
+
+Topic: Mood-based activity discovery
+Patricia's contribution: Independent product discovery and UX design
+Project status: Iterated prototype and MVP feature plan
+Project topics (not a claim of individual proficiency): Product discovery; UX research; Usability testing; Prototyping
+
+< All projects Independent project · May–June 2025
+
+My first UX project
+
+## WildWithin
+
+I started this project during my Google UX Design certificate in 2025. I wanted to explore how people decide what to do in their free time, especially when they don't have a plan.
+View prototype screens >
+
+Project at a glance My contribution Independent product discovery & UX design
+Research & testing 6 interviews · 6 usability-test participants
+Context Google UX Design Certificate · 2025
+Outcome Iterated prototype & MVP feature plan
+
+WildWithin. From mood to microadventure
+
+Original WildWithin project presentation, 2025. Designed during my Google UX Design Professional Certificate.
+Explore the case The challenge Discovery & insights Product decisions Prototype & iteration MVP & success metrics What I would do differently today
+
+### The problem
+
+People can have time to spare yet still struggle to decide what to do. Conventional planning tools often organise activities around categories, dates and logistics. I initially assumed the main barriers were time, availability and finding someone to go with. WildWithin began as an independent course project exploring whether a more emotionally relevant starting point could make discovery feel easier.
+
+The initial target audience was adults aged 18–35 who value spontaneity, balance and low-pressure connection. The exploratory interviews included adults aged 22–40, so the early findings also surfaced needs outside that intended segment.
+
+### User research and findings
+
+I interviewed six people about free-time routines, mood, energy, social preferences and barriers to spontaneous activities. The research used semi-structured interviews, empathy and affinity mapping, personas and competitor analysis. The sample was small, so the insights were directional rather than representative.
+Initial assumption
+
+#### Find a plan that fits the schedule.
+
+Time, location and availability seemed like the primary constraints.
+
+Research insight
+
+#### Find a plan that feels right.
+
+Participants described decision fatigue, low inspiration, social pressure and overly structured experiences. Emotional relevance and flexibility mattered alongside logistics.
+
+The personas represented different needs: spontaneous social discovery, quieter solo activities, beginner-friendly movement and restorative experiences. Competitor analysis highlighted an opportunity to combine mood-based suggestions with flexible solo and group plans, instead of relying exclusively on conventional event categories.
+
+### Product decisions
+
+#### Find Your Fix
+
+Start with mood, time and duration to explore relevant suggestions.
+
+#### Open Plans
+
+Browse activities already happening nearby without first selecting a mood.
+
+#### Host Your Own
+
+Create an activity, publish it and manage participation requests.
+
+The interaction model supports different levels of motivation and commitment. Users can discover ideas for themselves, browse social experiences or initiate a plan. The calendar and notifications help people manage activities after discovery.
+
+Desktop product flow · Original 2025 design
+
+### Prototype and usability testing
+
+The original work progressed from a sitemap and wireframes to low-fidelity and higher-fidelity desktop and mobile Figma prototypes. An unmoderated usability study with six participants, lasting around 30 minutes per session, explored the core flow.
+
+#### From wireframes to prototypes.
+
+Original process artefacts
+
+Desktop wireframes · Original 2025 design · Click to enlarge
+
+Mobile wireframes · Original 2025 design · Click to enlarge
+
+Finding 01
+
+#### Let users take the initiative.
+
+Participants wanted to create activities rather than only receive suggestions. This informed the Host Your Own feature.
+
+Finding 02
+
+#### Make mood optional.
+
+Users liked mood-based discovery but wanted to browse freely and see upcoming plans. This informed Open Plans.
+
+Mood-based discovery · Original 2025 design
+
+Host your own activity · Original 2025 design
+
+Upcoming activities · Original 2025 design
+
+#### One product, two screen sizes.
+
+Mobile prototype
+
+The phone prototype uses a bottom navigation bar for the calendar, home, notifications and profile. The original screens show how browsing, joining and managing plans translate from desktop to a smaller screen.
+
+Mobile navigation & activity management · Original 2025 design · Click to enlarge
+
+Browse & join activities · Original 2025 design · Click to enlarge
+
+Feedback described the experience as light and easy to use, but this was qualitative prototype feedback, not evidence of adoption or improved well-being. Accessibility considerations included labelled controls and a simple layout; a formal accessibility audit remained future work.
+
+### MVP and success metrics
+
+The 2025 MVP plan included Open Plans, Find Your Fix, Host Your Own, a personal calendar, notifications and user profiles. I defined potential measures of success before implementation.
+Mood-to-activity match Do suggestions fit users' stated needs?
+Time to decision How quickly can users find a suitable activity?
+Participation Do people actually join or complete plans?
+Retention Do people return to discover or host activities?
+Feeling-shift feedback How do users report feeling after an experience?
+
+These were proposed KPIs, not measured outcomes. WildWithin was a course prototype, not a launched service or a validated business.
+
+### What I would do differently today
+
+What I would do differently today
+
+WildWithin was one of my first attempts at designing a product from start to finish. In 2025, I built the Figma screens manually and mainly used ChatGPT to help with writing. I was still teaching myself many of the tools and techniques.
+
+Today, with my experience in AI product management and Human–Computer Interaction, I would approach the same challenge differently. AI can help me learn unfamiliar technical concepts faster, explore implementation options and turn a prototype into something people can actually use. I would use it as a development and learning partner, while keeping the product decisions, research and evaluation grounded in evidence.
+
+01 | Product scope
+
+#### Start with one clear value proposition.
+
+Test mood-based and open-plan discovery first. Defer the full social ecosystem until evidence supports it, and explore whether the business model and local activity supply are viable.
+
+02 | Build & learn
+
+#### Move beyond Figma.
+
+Use AI-assisted coding to build a small working pilot with real activity data, explicit preferences and simple feedback. Learn the underlying technical choices rather than relying on generated outputs blindly.
+
+03 | Design & trust
+
+#### Make the interaction clearer and safer.
+
+Improve typography, navigation, contrast and keyboard accessibility. Address privacy around mood and location, reporting and moderation, and the risks of meeting unfamiliar people.
+
+04 | Evaluation
+
+#### Measure what changes.
+
+Compare discovery approaches with users, measure recommendation relevance and time to decision, then test repeat use in a pilot. Keep emotional outcomes voluntary and avoid unsupported wellness claims.
+
+Source: my original WildWithin research and case study materials, May–June 2025, created for the Google UX Design Professional Certificate; original desktop and mobile prototype screenshots and low-fidelity wireframes. The retrospective reflects my current perspective, not work completed in 2025. Research and usability study each reported six participants; overlap between samples is not established.
+
+< All projects Next project | Time’s Up! >
+
+
+---
+
+# Time’s Up!
+
+Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup
+
+Topic: Digital well-being and product strategy
+Patricia's contribution: Team project; individual responsibilities not separately attributed
+Project status: Clickable prototype and proposed business model; no demonstrated clinical or commercial impact
+Project topics (not a claim of individual proficiency): Lean discovery; Product strategy; Concept testing; Service design
+
+< All projects The Valley · Lean Business Design & Innovation · 2026
+
+Product strategy
+
+## Time’s Up!
+
+For our product management studies at The Valley, we explored whether a short interruption could help people become more aware of their scrolling habits without making them feel guilty.
+
+Language note: This project was developed in Spanish. Some original materials, prototype screens and the video are in Spanish; the case study and explanations are in English.
+
+Project at a glance Context The Valley · Digital Product Management
+Focus Lean discovery & product strategy
+Validation 5 discovery interviews · 2 validation interviews · concept test
+Outcome Clickable prototype & proposed business model
+
+Time’s Up! Time’s Up!
+
+Original project cover · Team project, The Valley Master in Digital Product Management
+Explore the case Meet Sara Discovery & positioning Lean validation Product mechanism Product & business strategy Reflection & next steps
+
+### Meet Sara
+
+Meet Sara · Original AI-generated scenario film · Spanish
+
+Sara, a fictional persona, comes home tired and opens social media to switch off. What starts as a short break becomes an extended session of comparison and self-criticism. Our starting challenge was youth mental well-being; the team narrowed it to an everyday moment where a product could offer a small, meaningful intervention.
+Product question
+
+#### How might we interrupt automatic scrolling without adding guilt?
+
+Help users make a conscious choice, rather than imposing another rule.
+
+### Research and positioning
+
+5 screened, 60-minute discovery interviews
+18–35 initial target age range
+24–35 refined working target segment
+
+The team grouped interview findings through two levels of affinity mapping. Participants described accumulated fatigue, comparison and the gap between knowing what might help and having the energy to act. We hypothesised that an interruption should fit the moment of low energy, avoid judgement and make the next decision easier.
+Research insight
+
+#### Reduce activation effort.
+
+Alternatives such as exercise or talking to someone may require more initiative than an automatic scroll.
+
+Positioning hypothesis
+
+#### Support rather than punish.
+
+Our original comparison considered Opal, Touch Grass, Forest and Screen Time. The concept sought to differentiate through emotional check-ins and brief alternatives, not simply stricter limits.
+
+Research synthesis · Original team artefact (Spanish) · Click to enlarge
+
+Original competitive comparison · Original team artefact (Spanish) · Click to enlarge
+
+The sample was small; the narrowed age range and competitive positioning are exploratory hypotheses, not population-level findings or a current market audit.
+
+### Testing the concept
+
+The team carried out two validation interviews with people aged 24–35, reconstructing actual episodes of social media use. A Wizard-of-Oz concept test used iPhone Screen Time and simulated messages to explore the timing, language and friction of the interruption before developing a clickable prototype.
+01
+
+#### Timing
+
+Connect the pause to prolonged use, not an arbitrary notification.
+
+02
+
+#### Tone
+
+Use supportive wording and preserve autonomy.
+
+03
+
+#### Effort
+
+Keep the intervention short and simple.
+
+The qualitative feedback helped shape the proposed product mechanism. It did not establish that the concept reduces screen time or improves mental health.
+
+### How Time’s Up works
+
+01 · Pause
+A configured limit or extended session triggers an interruption.
+
+02 · Check in
+A quick emotional check-in informs the suggested reset.
+
+03 · Reset
+A brief activity such as breathing, movement or audio offers an alternative.
+
+04 · Choose
+Exit social media or return within the user's configured allowance.
+
+The service blueprint and wireframes translated the concept into an end-to-end journey, including onboarding, blocking settings, a progress dashboard and reward concepts. The team tested the clickable Figma happy path with users and reported simplifying the check-in and calls to action, making brief resets the default and emphasising progress against one's own baseline. The report does not specify the final prototype-test sample size.
+
+Service blueprint · Original team artefact (Spanish) · Click to enlarge
+
+Wireframes · Original team artefact (Spanish) · Click to enlarge
+
+Selected interaction screens · Original team artefact (Spanish) · Click to enlarge
+
+This is an interaction prototype, not an implemented screen blocker. Platform permissions and background monitoring would need technical validation.
+
+### Product and business strategy
+
+We proposed four groups of metrics so that the product could be judged on meaningful behaviour rather than clicks. These are planning measures and have not been collected in a live product.
+Acquisition
+
+#### Reach and onboard
+
+Onboarding completion and successful setup of screen-time preferences.
+
+Activation
+
+#### Deliver the first useful pause
+
+First conscious interruption, flow completion and intervention duration.
+
+Retention
+
+#### Return when needed
+
+Week-one and week-four retention, repeat use and churn without incentivising dependency.
+
+Impact
+
+#### Change scrolling behaviour
+
+Social media minutes, continuous session duration and return to previous patterns.
+
+Proposed KPI framework (targets, not results) · Original team artefact (Spanish) · Click to enlarge
+
+#### A business model that encourages going offline.
+
+#### Micro-reset partners
+
+Sponsored, short audio content integrated into resets.
+
+#### Offline rewards
+
+Proposed vouchers for physical experiences and products.
+
+#### Self-care sampling
+
+Optional brand promotions linked to habits, subject to ethical review.
+
+#### B2B
+
+Workplace well-being partnerships with employers and coworking spaces.
+
+All partnerships, revenue opportunities and targets were proposals. No partnership, revenue, clinical effect or market validation is claimed.
+
+### Reflection and next steps
+
+Product scope
+
+#### Validate the core first.
+
+Start with the interruption and decision flow before investing in vouchers, extensive dashboards or multiple monetisation models.
+
+UX & autonomy
+
+#### A pause should be a choice.
+
+Improve readability, CTA hierarchy and accessibility; ensure skipping or leaving is easy and avoid making a reset feel like a punishment.
+
+Technical feasibility
+
+#### Check platform constraints.
+
+Investigate device-level permissions, screen-time APIs, consent and local data handling before promising automatic interventions.
+
+Evidence & trust
+
+#### Measure behaviour in context.
+
+Evaluate opt-out, session length and perceived autonomy in a real-world pilot. Test commercial assumptions separately and avoid mental-health claims without evidence.
+
+Source: team report Memoria Time’s Up! (pp. 2–13) and original Lean Business Design & Innovation pitch (slides 16–23), The Valley, Master Digital Product Management. Original team video and interface materials are preserved in Spanish. This is a team project; individual responsibilities are not separately attributed. The retrospective presents proposed improvements, not completed work.
+
+< All projects Next project | Look Beyond >
