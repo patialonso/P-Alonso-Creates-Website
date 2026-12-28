@@ -1,0 +1,244 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person",
+      "name": "Patricia Alonso Muñoz",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#about",
+      "description": "Data Analytics graduate and MSc Information Studies (Human–Computer Interaction) student with experience in digital product management, enterprise AI and business analytics.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Charleston"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Amsterdam"
+      },
+      "knowsAbout": [
+        "Data analytics",
+        "Digital product management",
+        "User research",
+        "Human–computer interaction",
+        "Power BI",
+        "SQL",
+        "Prototyping",
+        "AI evaluation"
+      ],
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#website",
+      "name": "Alonso Creates",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/",
+      "inLanguage": "en",
+      "creator": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#collection",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html",
+      "name": "Alonso Creates — Portfolio",
+      "isPartOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#website"
+      },
+      "about": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look",
+      "name": "Look Beyond",
+      "description": "Museum visitor experience. Tested interactive prototype",
+      "contributor": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      },
+      "keywords": [
+        "User research",
+        "Interaction design",
+        "Prototyping",
+        "Usability testing"
+      ],
+      "isPartOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#collection"
+      },
+      "inLanguage": "en",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo",
+      "name": "ECHO",
+      "description": "Multimodal environmental awareness. Working hardware–software playback prototype; exploratory human experiments and held-out model tests",
+      "contributor": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      },
+      "keywords": [
+        "Multimodal interaction",
+        "Applied machine learning",
+        "Prototyping",
+        "Human evaluation"
+      ],
+      "isPartOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#collection"
+      },
+      "inLanguage": "en",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo",
+      "name": "Tempo",
+      "description": "Running analytics and information organisation. Working website and semantic model; four persona use cases",
+      "contributor": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      },
+      "keywords": [
+        "Information architecture",
+        "Data visualisation",
+        "Ontology",
+        "RDF",
+        "Machine learning"
+      ],
+      "isPartOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#collection"
+      },
+      "inLanguage": "en",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind",
+      "name": "UniFind",
+      "description": "Conversational university discovery. Interactive Figma prototype; evaluation and technical architecture proposed, not implemented",
+      "contributor": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      },
+      "keywords": [
+        "Human–AI interaction",
+        "Explainable AI",
+        "Interaction design",
+        "User autonomy"
+      ],
+      "isPartOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#collection"
+      },
+      "inLanguage": "en",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin",
+      "name": "WildWithin",
+      "description": "Mood-based activity discovery. Iterated prototype and MVP feature plan",
+      "contributor": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      },
+      "keywords": [
+        "Product discovery",
+        "UX research",
+        "Usability testing",
+        "Prototyping"
+      ],
+      "isPartOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#collection"
+      },
+      "inLanguage": "en",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup",
+      "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup",
+      "name": "Time’s Up!",
+      "description": "Digital well-being and product strategy. Clickable prototype and proposed business model; no demonstrated clinical or commercial impact",
+      "contributor": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      },
+      "keywords": [
+        "Lean discovery",
+        "Product strategy",
+        "Concept testing",
+        "Service design"
+      ],
+      "isPartOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#collection"
+      },
+      "inLanguage": "en",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup"
+      }
+    }
+  ]
+}
