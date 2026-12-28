@@ -1,0 +1,27 @@
+@prefix ac: <https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/ontology.ttl#> .
+@prefix cv: <https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#> .
+@prefix schema: <https://schema.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+ac:ResourceShape a sh:NodeShape ; sh:targetClass ac:Project, ac:WorkExperience ;
+  sh:property [ sh:path ac:status ; sh:minCount 1 ; sh:maxCount 1 ; sh:node ac:StatusConceptShape ] ;
+  sh:property [ sh:path ac:topic ; sh:minCount 1 ; sh:node ac:TopicConceptShape ] ;
+  sh:property [ sh:path ac:hasEvidence ; sh:minCount 1 ; sh:class ac:Evidence ] ;
+  sh:property [ sh:path dcterms:source ; sh:minCount 1 ; sh:nodeKind sh:IRI ] .
+ac:TopicConceptShape a sh:NodeShape ; sh:property [ sh:path skos:inScheme ; sh:hasValue cv:topics ] .
+ac:StatusConceptShape a sh:NodeShape ; sh:property [ sh:path skos:inScheme ; sh:hasValue cv:statuses ] .
+ac:EvidenceShape a sh:NodeShape ; sh:targetClass ac:Evidence ;
+  sh:property [ sh:path ac:aboutResource ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path ac:attribution ; sh:minCount 1 ; sh:maxCount 1 ; sh:in (cv:individual cv:team cv:planned cv:listed) ] ;
+  sh:property [ sh:path ac:statement ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+  sh:property [ sh:path ac:topic ; sh:minCount 1 ; sh:node ac:TopicConceptShape ] ;
+  sh:property [ sh:path dcterms:source ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:or ( [ sh:property [ sh:path ac:attribution ; sh:hasValue cv:individual ] ; sh:property [ sh:path ac:creditedPerson ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Person ] ] [ sh:property [ sh:path ac:attribution ; sh:in (cv:team cv:planned cv:listed) ] ; sh:property [ sh:path ac:creditedPerson ; sh:maxCount 0 ] ] ) .
+ac:PersonEvidenceShape a sh:NodeShape ; sh:targetClass schema:Person ;
+  sh:property [ sh:path ac:hasEvidence ; sh:node [ sh:class ac:Evidence ; sh:property [ sh:path ac:attribution ; sh:hasValue cv:individual ] ] ] .
