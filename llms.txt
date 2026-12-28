@@ -12,6 +12,14 @@ The visual site and the text representation describe the same public content. Pr
 - [Full text knowledge](https://patialonso.github.io/P-Alonso-Creates-Website/llms-full.txt): Public CV and all six case studies with their evidence and limitations.
 - [Semantic metadata](https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld): Linked entities, project descriptions, topics and source references.
 
+## Evidence and semantic resources
+
+- [Evidence index](https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/evidence.md): Source-backed statements linked to controlled topics, with individual, team and planned attribution.
+- [Ontology](https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/ontology.ttl): Classes and relationships in RDF/OWL.
+- [Controlled vocabulary](https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl): SKOS preferred labels, lexical variants, broader terms and status concepts.
+- [Validation shapes](https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/shapes.ttl): SHACL integrity constraints.
+- [Information model documentation](https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/README.md): Scope, competency questions and maintenance.
+
 ## Projects
 
 - [Look Beyond](https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look): Museum visitor experience. Tested interactive prototype.
