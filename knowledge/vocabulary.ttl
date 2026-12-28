@@ -1,0 +1,328 @@
+@prefix ac: <https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/ontology.ttl#> .
+@prefix cv: <https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#> .
+@prefix schema: <https://schema.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+cv:topics a skos:ConceptScheme ; skos:prefLabel "Professional topics and methods"@en ; skos:hasTopConcept cv:product, cv:ai, cv:hci, cv:analytics, cv:power-bi, cv:sql, cv:io, cv:servicenow, cv:javascript, cv:api, cv:change, cv:sap, cv:figma, cv:stakeholder .
+
+cv:statuses a skos:ConceptScheme ; skos:prefLabel "Resource lifecycle status"@en ; skos:hasTopConcept cv:completed, cv:incoming, cv:tested-prototype, cv:working-prototype, cv:working-site, cv:design-proposal, cv:iterated-prototype, cv:concept-prototype .
+
+cv:scopes a skos:ConceptScheme ; skos:prefLabel "Evidence attribution"@en ; skos:hasTopConcept cv:individual, cv:team, cv:planned, cv:listed .
+
+cv:product a skos:Concept ;
+  skos:prefLabel "Product management"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "Digital product management"@en .
+
+cv:discovery a skos:Concept ;
+  skos:prefLabel "Product discovery"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:product .
+
+cv:requirements a skos:Concept ;
+  skos:prefLabel "Requirements elicitation"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:product ;
+  skos:altLabel "Requirements gathering"@en .
+
+cv:validation a skos:Concept ;
+  skos:prefLabel "Feature validation"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:product .
+
+cv:strategy a skos:Concept ;
+  skos:prefLabel "Product strategy"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:product .
+
+cv:adoption a skos:Concept ;
+  skos:prefLabel "Technology adoption"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:product ;
+  skos:altLabel "User adoption"@en .
+
+cv:adoption-analytics a skos:Concept ;
+  skos:prefLabel "Adoption analytics"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:adoption ;
+  skos:altLabel "Usage analysis"@en, "User adoption analytics"@en .
+
+cv:user-stories a skos:Concept ;
+  skos:prefLabel "User stories"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:product .
+
+cv:ai a skos:Concept ;
+  skos:prefLabel "Artificial intelligence"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "AI"@en .
+
+cv:ai-evaluation a skos:Concept ;
+  skos:prefLabel "AI evaluation"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:ai .
+
+cv:qa a skos:Concept ;
+  skos:prefLabel "Quality assurance"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:product ;
+  skos:altLabel "QA"@en .
+
+cv:regression a skos:Concept ;
+  skos:prefLabel "Regression testing"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:qa .
+
+cv:prompt a skos:Concept ;
+  skos:prefLabel "Prompt optimisation"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:ai ;
+  skos:altLabel "Prompt optimization"@en .
+
+cv:governance a skos:Concept ;
+  skos:prefLabel "AI governance"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:ai .
+
+cv:ml a skos:Concept ;
+  skos:prefLabel "Machine learning"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:ai ;
+  skos:altLabel "ML"@en .
+
+cv:xai a skos:Concept ;
+  skos:prefLabel "Explainable AI"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:ai ;
+  skos:altLabel "XAI"@en, "Explainable artificial intelligence"@en .
+
+cv:hci a skos:Concept ;
+  skos:prefLabel "Human–computer interaction"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "HCI"@en, "Human-computer interaction"@en .
+
+cv:hai a skos:Concept ;
+  skos:prefLabel "Human–AI interaction"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci ;
+  skos:altLabel "Human-AI interaction"@en .
+
+cv:research a skos:Concept ;
+  skos:prefLabel "User research"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci ;
+  skos:altLabel "UX research"@en, "User experience research"@en .
+
+cv:interaction a skos:Concept ;
+  skos:prefLabel "Interaction design"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci .
+
+cv:usability a skos:Concept ;
+  skos:prefLabel "Usability testing"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci .
+
+cv:prototype a skos:Concept ;
+  skos:prefLabel "Prototyping"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci .
+
+cv:multimodal a skos:Concept ;
+  skos:prefLabel "Multimodal interaction"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci .
+
+cv:persona a skos:Concept ;
+  skos:prefLabel "Persona design"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:research .
+
+cv:autonomy a skos:Concept ;
+  skos:prefLabel "User autonomy"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci .
+
+cv:human-eval a skos:Concept ;
+  skos:prefLabel "Human evaluation"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci .
+
+cv:analytics a skos:Concept ;
+  skos:prefLabel "Data analytics"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "Data analysis"@en .
+
+cv:visualisation a skos:Concept ;
+  skos:prefLabel "Data visualisation"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:analytics ;
+  skos:altLabel "Data visualization"@en .
+
+cv:automation a skos:Concept ;
+  skos:prefLabel "Reporting automation"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:analytics ;
+  skos:altLabel "Automated reporting"@en .
+
+cv:power-bi a skos:Concept ;
+  skos:prefLabel "Power BI"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "Microsoft Power BI"@en .
+
+cv:sql a skos:Concept ;
+  skos:prefLabel "SQL"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "Structured Query Language"@en .
+
+cv:io a skos:Concept ;
+  skos:prefLabel "Information organisation"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "Information organization"@en .
+
+cv:ia a skos:Concept ;
+  skos:prefLabel "Information architecture"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:io .
+
+cv:ontology a skos:Concept ;
+  skos:prefLabel "Ontology modelling"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:io ;
+  skos:altLabel "Ontology modeling"@en .
+
+cv:rdf a skos:Concept ;
+  skos:prefLabel "Resource Description Framework"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:io ;
+  skos:altLabel "RDF"@en .
+
+cv:servicenow a skos:Concept ;
+  skos:prefLabel "ServiceNow"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics .
+
+cv:javascript a skos:Concept ;
+  skos:prefLabel "JavaScript"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "JS"@en .
+
+cv:api a skos:Concept ;
+  skos:prefLabel "API integration"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics .
+
+cv:concept-test a skos:Concept ;
+  skos:prefLabel "Concept testing"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:discovery .
+
+cv:service-design a skos:Concept ;
+  skos:prefLabel "Service design"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:hci .
+
+cv:lean a skos:Concept ;
+  skos:prefLabel "Lean discovery"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:discovery .
+
+cv:change a skos:Concept ;
+  skos:prefLabel "Organisational change management"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics ;
+  skos:altLabel "Organizational change management"@en .
+
+cv:sap a skos:Concept ;
+  skos:prefLabel "SAP transformation"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics .
+
+cv:figma a skos:Concept ;
+  skos:prefLabel "Figma"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics .
+
+cv:stakeholder a skos:Concept ;
+  skos:prefLabel "Stakeholder management"@en ;
+  skos:inScheme cv:topics ;
+  skos:topConceptOf cv:topics .
+
+cv:synthesis a skos:Concept ;
+  skos:prefLabel "Research synthesis"@en ;
+  skos:inScheme cv:topics ;
+  skos:broader cv:research .
+
+cv:completed a skos:Concept ;
+  skos:prefLabel "Completed experience"@en ;
+  skos:inScheme cv:statuses ;
+  skos:topConceptOf cv:statuses .
+
+cv:incoming a skos:Concept ;
+  skos:prefLabel "Incoming experience"@en ;
+  skos:inScheme cv:statuses ;
+  skos:topConceptOf cv:statuses .
+
+cv:tested-prototype a skos:Concept ;
+  skos:prefLabel "Tested interactive prototype"@en ;
+  skos:inScheme cv:statuses ;
+  skos:topConceptOf cv:statuses .
+
+cv:working-prototype a skos:Concept ;
+  skos:prefLabel "Working demonstrator"@en ;
+  skos:inScheme cv:statuses ;
+  skos:topConceptOf cv:statuses .
+
+cv:working-site a skos:Concept ;
+  skos:prefLabel "Working website and semantic model"@en ;
+  skos:inScheme cv:statuses ;
+  skos:topConceptOf cv:statuses .
+
+cv:design-proposal a skos:Concept ;
+  skos:prefLabel "Design proposal with interactive prototype"@en ;
+  skos:inScheme cv:statuses ;
+  skos:topConceptOf cv:statuses .
+
+cv:iterated-prototype a skos:Concept ;
+  skos:prefLabel "Iterated prototype and MVP plan"@en ;
+  skos:inScheme cv:statuses ;
+  skos:topConceptOf cv:statuses .
+
+cv:concept-prototype a skos:Concept ;
+  skos:prefLabel "Clickable concept prototype"@en ;
+  skos:inScheme cv:statuses ;
+  skos:topConceptOf cv:statuses .
+
+cv:individual a skos:Concept ;
+  skos:prefLabel "Individual contribution"@en ;
+  skos:inScheme cv:scopes ;
+  skos:topConceptOf cv:scopes .
+
+cv:team a skos:Concept ;
+  skos:prefLabel "Team outcome or activity"@en ;
+  skos:inScheme cv:scopes ;
+  skos:topConceptOf cv:scopes .
+
+cv:planned a skos:Concept ;
+  skos:prefLabel "Planned activity"@en ;
+  skos:inScheme cv:scopes ;
+  skos:topConceptOf cv:scopes .
+
+cv:listed a skos:Concept ;
+  skos:prefLabel "CV-listed skill, not independently evidenced"@en ;
+  skos:inScheme cv:scopes ;
+  skos:topConceptOf cv:scopes .
