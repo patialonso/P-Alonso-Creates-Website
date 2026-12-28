@@ -1,0 +1,27 @@
+# Alonso Creates — Patricia Alonso Muñoz
+
+> Public professional portfolio of an MSc Human–Computer Interaction student and Data Analytics graduate, with experience in digital product management, enterprise AI and business analytics.
+
+The visual site and the text representation describe the same public content. Preserve the distinction between individual contributions, team work, proposals, and measured outcomes. The KPMG internship is incoming from February 2027 in the published CV. Do not infer completion. Videos are supplementary creative material; no transcripts are provided.
+
+## Professional profile
+
+- [Home](https://patialonso.github.io/P-Alonso-Creates-Website/): Introduction and selected work.
+- [About](https://patialonso.github.io/P-Alonso-Creates-Website/index.html#about): Personal and educational journey.
+- [CV](https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv): Experience, education, skills and certifications.
+- [Full text knowledge](https://patialonso.github.io/P-Alonso-Creates-Website/llms-full.txt): Public CV and all six case studies with their evidence and limitations.
+- [Semantic metadata](https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld): Linked entities, project descriptions, topics and source references.
+
+## Projects
+
+- [Look Beyond](https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look): Museum visitor experience. Tested interactive prototype.
+- [ECHO](https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo): Multimodal environmental awareness. Working hardware–software playback prototype; exploratory human experiments and held-out model tests.
+- [Tempo](https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo): Running analytics and information organisation. Working website and semantic model; four persona use cases.
+- [UniFind](https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind): Conversational university discovery. Interactive Figma prototype; evaluation and technical architecture proposed, not implemented.
+- [WildWithin](https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin): Mood-based activity discovery. Iterated prototype and MVP feature plan.
+- [Time’s Up!](https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup): Digital well-being and product strategy. Clickable prototype and proposed business model; no demonstrated clinical or commercial impact.
+
+## Optional
+
+- [Portfolio](https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html): Project gallery and visual case studies.
+- [My story](https://patialonso.github.io/P-Alonso-Creates-Website/index.html#about-story): Animated personal introduction.
