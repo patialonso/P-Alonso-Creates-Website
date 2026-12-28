@@ -1,0 +1,27 @@
+@prefix ac: <https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/ontology.ttl#> .
+@prefix cv: <https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#> .
+@prefix schema: <https://schema.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+<https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/ontology.ttl> a owl:Ontology ; rdfs:label "Alonso Creates professional evidence ontology"@en ; owl:versionInfo "1.0" ; rdfs:comment "Lightweight model of public portfolio evidence; absence of evidence does not establish absence of capability."@en .
+
+ac:Project a owl:Class ; rdfs:subClassOf schema:CreativeWork ; rdfs:label "Portfolio project"@en .
+ac:WorkExperience a owl:Class ; rdfs:label "Work experience"@en .
+ac:Evidence a owl:Class ; rdfs:label "Source-backed evidence statement"@en ; rdfs:comment "A statement from the public CV or case study, not independent verification."@en .
+ac:hasExperience a owl:ObjectProperty ; rdfs:domain schema:Person ; rdfs:range ac:WorkExperience .
+ac:hasEvidence a owl:ObjectProperty ; rdfs:range ac:Evidence .
+ac:aboutResource a owl:ObjectProperty ; rdfs:domain ac:Evidence .
+ac:creditedPerson a owl:ObjectProperty ; rdfs:domain ac:Evidence ; rdfs:range schema:Person .
+ac:topic a owl:ObjectProperty ; rdfs:range skos:Concept ; rdfs:comment "Subject matter; not by itself a demonstrated skill."@en .
+ac:status a owl:ObjectProperty ; rdfs:range skos:Concept .
+ac:attribution a owl:ObjectProperty ; rdfs:domain ac:Evidence ; rdfs:range skos:Concept .
+ac:statement a owl:DatatypeProperty ; rdfs:domain ac:Evidence ; rdfs:range xsd:string .
+ac:contributionNote a owl:DatatypeProperty ; rdfs:domain ac:Project ; rdfs:range xsd:string .
+ac:organisationName a owl:DatatypeProperty ; rdfs:domain ac:WorkExperience ; rdfs:range xsd:string .
+ac:dateDescription a owl:DatatypeProperty ; rdfs:domain ac:WorkExperience ; rdfs:range xsd:string .
