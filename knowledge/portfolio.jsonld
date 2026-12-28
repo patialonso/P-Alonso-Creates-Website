@@ -1,7 +1,10 @@
 {
   "@context": {
     "@vocab": "https://schema.org/",
-    "dcterms": "http://purl.org/dc/terms/"
+    "dcterms": "http://purl.org/dc/terms/",
+    "ac": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/ontology.ttl#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
   },
   "@graph": [
     {
@@ -30,7 +33,56 @@
       ],
       "dcterms:source": {
         "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
-      }
+      },
+      "ac:hasExperience": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-arthrex"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-hp"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-bizsolutions"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-kpmg"
+        }
+      ],
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-eval"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-analytics"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-product"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-governance"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-hp-reporting"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-biz-portals"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-look-contribution"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-tempo-contribution"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-research"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-test"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-figma"
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -102,7 +154,10 @@
       }
     },
     {
-      "@type": "CreativeWork",
+      "@type": [
+        "CreativeWork",
+        "ac:Project"
+      ],
       "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look",
       "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look",
       "name": "Look Beyond",
@@ -122,10 +177,42 @@
       "inLanguage": "en",
       "dcterms:source": {
         "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look"
-      }
+      },
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#tested-prototype"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#research"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#interaction"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#usability"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#synthesis"
+        }
+      ],
+      "ac:contributionNote": "Research synthesis, design and evaluation; documented contributions to methodology, analysis and artefacts.",
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-look-contribution"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-look-validation"
+        }
+      ]
     },
     {
-      "@type": "CreativeWork",
+      "@type": [
+        "CreativeWork",
+        "ac:Project"
+      ],
       "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo",
       "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo",
       "name": "ECHO",
@@ -145,10 +232,36 @@
       "inLanguage": "en",
       "dcterms:source": {
         "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo"
-      }
+      },
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#working-prototype"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#multimodal"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ml"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#human-eval"
+        }
+      ],
+      "ac:contributionNote": "Team project; individual hardware and machine-learning responsibilities not separately attributed.",
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-echo-team"
+        }
+      ]
     },
     {
-      "@type": "CreativeWork",
+      "@type": [
+        "CreativeWork",
+        "ac:Project"
+      ],
       "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo",
       "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo",
       "name": "Tempo",
@@ -169,10 +282,48 @@
       "inLanguage": "en",
       "dcterms:source": {
         "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo"
-      }
+      },
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#working-site"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ia"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#visualisation"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ontology"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#rdf"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ml"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#persona"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#io"
+        }
+      ],
+      "ac:contributionNote": "Website design, persona refinement and report review; ontology, machine learning and development are credited to the responsible team members.",
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-tempo-contribution"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-tempo-team"
+        }
+      ]
     },
     {
-      "@type": "CreativeWork",
+      "@type": [
+        "CreativeWork",
+        "ac:Project"
+      ],
       "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind",
       "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind",
       "name": "UniFind",
@@ -192,10 +343,39 @@
       "inLanguage": "en",
       "dcterms:source": {
         "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind"
-      }
+      },
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#design-proposal"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hai"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#xai"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#interaction"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#autonomy"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        }
+      ],
+      "ac:contributionNote": "Team design proposal; individual contributions not separately attributed.",
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-unifind-team"
+        }
+      ]
     },
     {
-      "@type": "CreativeWork",
+      "@type": [
+        "CreativeWork",
+        "ac:Project"
+      ],
       "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin",
       "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin",
       "name": "WildWithin",
@@ -215,10 +395,45 @@
       "inLanguage": "en",
       "dcterms:source": {
         "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
-      }
+      },
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#iterated-prototype"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#discovery"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#research"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#usability"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#figma"
+        }
+      ],
+      "ac:contributionNote": "Independent product discovery and UX design.",
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-research"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-test"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-figma"
+        }
+      ]
     },
     {
-      "@type": "CreativeWork",
+      "@type": [
+        "CreativeWork",
+        "ac:Project"
+      ],
       "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup",
       "url": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup",
       "name": "Time’s Up!",
@@ -238,6 +453,1707 @@
       "inLanguage": "en",
       "dcterms:source": {
         "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup"
+      },
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#concept-prototype"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#lean"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#strategy"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#concept-test"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#service-design"
+        }
+      ],
+      "ac:contributionNote": "Team project; individual responsibilities not separately attributed.",
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-timesup-team"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-arthrex",
+      "@type": "ac:WorkExperience",
+      "name": "Digital Product Management Intern, AI Technologies",
+      "ac:organisationName": "Arthrex",
+      "ac:dateDescription": "Mar 2026 – Aug 2026",
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#completed"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai-evaluation"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#qa"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prompt"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#regression"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#adoption-analytics"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#power-bi"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#requirements"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#user-stories"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#validation"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#governance"
+        }
+      ],
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-eval"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-analytics"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-product"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-governance"
+        }
+      ],
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-hp",
+      "@type": "ac:WorkExperience",
+      "name": "Business & HR Analyst",
+      "ac:organisationName": "HP Inc.",
+      "ac:dateDescription": "Apr 2024 – Apr 2025",
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#completed"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#analytics"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#automation"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#visualisation"
+        }
+      ],
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-hp-reporting"
+        }
+      ],
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-bizsolutions",
+      "@type": "ac:WorkExperience",
+      "name": "Junior Developer Intern",
+      "ac:organisationName": "Bizsolutions.tech",
+      "ac:dateDescription": "May 2023 – Dec 2023",
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#completed"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#servicenow"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#javascript"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#api"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#interaction"
+        }
+      ],
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-biz-portals"
+        }
+      ],
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-kpmg",
+      "@type": "ac:WorkExperience",
+      "name": "SAP Technology Consulting | MSc Thesis Intern",
+      "ac:organisationName": "KPMG",
+      "ac:dateDescription": "Starting Feb 2027",
+      "ac:status": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#incoming"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#sap"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#adoption"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#change"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#requirements"
+        }
+      ],
+      "ac:hasEvidence": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-kpmg-plan"
+        }
+      ],
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-eval",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-arthrex"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai-evaluation"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#qa"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#regression"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prompt"
+        }
+      ],
+      "ac:statement": "Developed AI evaluation and quality assurance processes through failure analysis, regression testing, prompt optimisation and evaluation dataset maintenance.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-analytics",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-arthrex"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#power-bi"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#adoption-analytics"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#requirements"
+        }
+      ],
+      "ac:statement": "Built Power BI reporting and adoption analytics and helped define requirements for a Databricks-based reporting architecture.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-product",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-arthrex"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#user-stories"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#validation"
+        }
+      ],
+      "ac:statement": "Collaborated with Engineering, Product Marketing, Content Management and Analytics; created user stories, identified bugs, validated features and supported release readiness.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-arthrex-governance",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-arthrex"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#governance"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        }
+      ],
+      "ac:statement": "Prototyped AI governance agents using Atlassian Rovo and Microsoft Copilot for solution guidance, agent classification and automated documentation.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-hp-reporting",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-hp"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#automation"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#analytics"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#visualisation"
+        }
+      ],
+      "ac:statement": "Built people analytics dashboards and automated reporting workflows, reducing manual work by 60%.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-biz-portals",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-bizsolutions"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#servicenow"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#javascript"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#api"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#interaction"
+        }
+      ],
+      "ac:statement": "Developed custom widgets using JavaScript and ServiceNow APIs to meet specific functional requirements.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-look-contribution",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#research"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#synthesis"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#interaction"
+        }
+      ],
+      "ac:statement": "My documented contribution included synthesising the bodystorming insights with Roos, creating the empathy maps and ecosystem map, contributing to the journey and concept sketches, methodology, analysis, visualisation, report writing and project administration.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-look-validation",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#team"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#usability"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        }
+      ],
+      "ac:statement": "The concept, prototype and evaluation were team work.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-tempo-contribution",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#persona"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#interaction"
+        }
+      ],
+      "ac:statement": "Report template, introduction, persona refinement, website design, cross-review of project components and final report review, as documented in the final report's individual contributions (p. 8).",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-tempo-team",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#team"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ontology"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#rdf"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ml"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ia"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#io"
+        }
+      ],
+      "ac:statement": "Ontology, machine learning and development are credited to the team members responsible; I present them here as part of our shared organising system.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-echo-team",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#team"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#multimodal"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ml"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#human-eval"
+        }
+      ],
+      "ac:statement": "We built a physical prototype, trained a classifier and tested how people interpreted the signals.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-unifind-team",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#team"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hai"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#xai"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        }
+      ],
+      "ac:statement": "Scope: academic team design proposal and interactive Figma prototype. Prototype match values and university information are illustrative. No live recommendation model or measured evaluation outcomes are claimed.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-research",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#research"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#discovery"
+        }
+      ],
+      "ac:statement": "I interviewed six people about free-time routines, mood, energy, social preferences and barriers to spontaneous activities.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-test",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#usability"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        }
+      ],
+      "ac:statement": "An unmoderated usability study with six participants, lasting around 30 minutes per session, explored the core flow.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-wildwithin-figma",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#figma"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype"
+        }
+      ],
+      "ac:statement": "In 2025, I built the Figma screens manually and mainly used ChatGPT to help with writing.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin"
+      },
+      "ac:creditedPerson": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/#person"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-timesup-team",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#team"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#lean"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#concept-test"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#strategy"
+        }
+      ],
+      "ac:statement": "The team carried out two validation interviews with people aged 24–35, reconstructing actual episodes of social media use.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#evidence-kpmg-plan",
+      "@type": "ac:Evidence",
+      "ac:aboutResource": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/portfolio.jsonld#experience-kpmg"
+      },
+      "ac:attribution": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#planned"
+      },
+      "ac:topic": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#sap"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#adoption"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#change"
+        }
+      ],
+      "ac:statement": "Planned thesis: design and evaluate a practitioner-facing framework for identifying and prioritising adoption barriers.",
+      "dcterms:source": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "Professional topics and methods",
+        "@language": "en"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#analytics"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#power-bi"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#sql"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#io"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#servicenow"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#javascript"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#api"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#change"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#sap"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#figma"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#stakeholder"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "Resource lifecycle status",
+        "@language": "en"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#completed"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#incoming"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#tested-prototype"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#working-prototype"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#working-site"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#design-proposal"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#iterated-prototype"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#concept-prototype"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "Evidence attribution",
+        "@language": "en"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#team"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#planned"
+        },
+        {
+          "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#listed"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Product management",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Digital product management",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#discovery",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Product discovery",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#requirements",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Requirements elicitation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Requirements gathering",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#validation",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Feature validation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#strategy",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Product strategy",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#adoption",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Technology adoption",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "User adoption",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#adoption-analytics",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Adoption analytics",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#adoption"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Usage analysis",
+          "@language": "en"
+        },
+        {
+          "@value": "User adoption analytics",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#user-stories",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "User stories",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Artificial intelligence",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "AI",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai-evaluation",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "AI evaluation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#qa",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Quality assurance",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#product"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "QA",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#regression",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Regression testing",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#qa"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prompt",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Prompt optimisation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Prompt optimization",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#governance",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "AI governance",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ml",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Machine learning",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "ML",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#xai",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Explainable AI",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ai"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "XAI",
+          "@language": "en"
+        },
+        {
+          "@value": "Explainable artificial intelligence",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Human–computer interaction",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "HCI",
+          "@language": "en"
+        },
+        {
+          "@value": "Human-computer interaction",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hai",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Human–AI interaction",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Human-AI interaction",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#research",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "User research",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "UX research",
+          "@language": "en"
+        },
+        {
+          "@value": "User experience research",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#interaction",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Interaction design",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#usability",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Usability testing",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#prototype",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Prototyping",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#multimodal",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Multimodal interaction",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#persona",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Persona design",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#research"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#autonomy",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "User autonomy",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#human-eval",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Human evaluation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#analytics",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Data analytics",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Data analysis",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#visualisation",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Data visualisation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#analytics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Data visualization",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#automation",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Reporting automation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#analytics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Automated reporting",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#power-bi",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Power BI",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Microsoft Power BI",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#sql",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "SQL",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Structured Query Language",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#io",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Information organisation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Information organization",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ia",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Information architecture",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#io"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#ontology",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Ontology modelling",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#io"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Ontology modeling",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#rdf",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Resource Description Framework",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#io"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "RDF",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#servicenow",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ServiceNow",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#javascript",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "JavaScript",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "JS",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#api",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "API integration",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#concept-test",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Concept testing",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#discovery"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#service-design",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Service design",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#hci"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#lean",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Lean discovery",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#discovery"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#change",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Organisational change management",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "Organizational change management",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#sap",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "SAP transformation",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#figma",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Figma",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#stakeholder",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Stakeholder management",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#synthesis",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Research synthesis",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#topics"
+      },
+      "skos:broader": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#research"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#completed",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Completed experience",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#incoming",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Incoming experience",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#tested-prototype",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Tested interactive prototype",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#working-prototype",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Working demonstrator",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#working-site",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Working website and semantic model",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#design-proposal",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Design proposal with interactive prototype",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#iterated-prototype",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Iterated prototype and MVP plan",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#concept-prototype",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Clickable concept prototype",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#statuses"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#individual",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Individual contribution",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#team",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Team outcome or activity",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#planned",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "Planned activity",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes"
+      }
+    },
+    {
+      "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#listed",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "CV-listed skill, not independently evidenced",
+        "@language": "en"
+      },
+      "skos:inScheme": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://patialonso.github.io/P-Alonso-Creates-Website/knowledge/vocabulary.ttl#scopes"
       }
     }
   ]
