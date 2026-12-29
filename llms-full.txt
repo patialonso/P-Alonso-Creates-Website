@@ -295,6 +295,17 @@ Source: https://patialonso.github.io/P-Alonso-Creates-Website/index.html#cv
 
 Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#look
 
+## Product management overview
+
+Product challenge: Guidance without losing visitor autonomy
+My contribution: Research synthesis, concept development & evaluation
+Key decision: Optional guidance over fixed itineraries
+Outcome: Tested prototype · 12 participants
+
+What we learned: 9 of 12 participants found choosing artworks easy, and 9 of 12 often deviated from their plans.
+Product decision: Prioritise flexible guidance and pause/resume over a fixed tour. When Q42 confirmed that beacons had been removed, use manual location confirmation instead.
+What I would prioritise next (retrospective recommendation, not completed work): Test recommendation relevance and manual location updates in a real museum visit before investing in more automation. Compare wayfinding success, check-in effort and perceived autonomy.
+
 Topic: Museum visitor experience
 Patricia's contribution: Research synthesis, design and evaluation (team project)
 Project status: Tested interactive prototype
@@ -458,6 +469,17 @@ Scope: academic team prototype, not a deployed Rijksmuseum feature. Recommendati
 # ECHO
 
 Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#echo
+
+## Product management overview
+
+Product challenge: Awareness when eyes and hands are occupied
+Contribution: Team prototype & experimentation
+Key decision: Vibration plus interpretation, not replacement of vision
+Outcome: Working demonstrator · exploratory tests
+
+What we learned: An exploratory interview challenged the assumption that adding information improves accessibility. Later, the simulated automation test showed that even correct labels could be doubted.
+Product decision: Keep the raw vibration and supplement it with semantic feedback; treat uncertain interpretation as a product risk.
+What I would prioritise next (retrospective recommendation, not completed work): Validate real transmitted signals with independent physical-source splits and controlled human tests. Measure false alarms, latency and trust calibration before considering any operational deployment.
 
 Topic: Multimodal environmental awareness
 Patricia's contribution: Team project; individual hardware and machine-learning responsibilities are not separately attributed in the overview
@@ -667,6 +689,17 @@ Explore GitHub repository > Read technical notes >
 # Tempo
 
 Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#tempo
+
+## Product management overview
+
+Product challenge: Different needs, one running dataset
+My contribution: Website design, personas & report review
+Key decision: Two workspaces, shared information model
+Outcome: Working website · four use cases
+
+What we learned: The four personas needed different levels of information, and the medical use case lacked essential clinical context.
+Product decision: Use one organising system with basic, advanced and professional views; describe statistical patterns without prescribing training or clinical decisions.
+What I would prioritise next (retrospective recommendation, not completed work): Validate basic and advanced views with actual runners and coaches. Prioritise interpretability and relevant comparisons before adding more metrics or making clinical claims.
 
 Topic: Running analytics and information organisation
 Patricia's contribution: Website design, personas and report review (team project)
@@ -931,6 +964,17 @@ Scope: academic team project using historical Endomondo data. Dashboard values a
 
 Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#unifind
 
+## Product management overview
+
+Product challenge: Help students discover relevant universities
+Contribution: Team design proposal
+Key decision: Discovery first, not end-to-end admissions
+Outcome: Figma prototype · evaluation proposed
+
+What we learned: The initial scope included deadlines, documents and application feedback, creating distinct technical and ethical challenges.
+Product decision: Narrow the product to preference discovery and explainable shortlists; preserve the student's ability to challenge recommendations.
+What I would prioritise next (retrospective recommendation, not completed work): Test whether prospective international students' priorities are correctly understood and whether sourced recommendations improve discovery versus conventional filters. Validate data coverage before expanding scope.
+
 Topic: Conversational university discovery
 Patricia's contribution: Team design proposal
 Project status: Interactive Figma prototype; evaluation and technical architecture proposed, not implemented
@@ -1132,6 +1176,17 @@ Scope: academic team design proposal and interactive Figma prototype. Prototype 
 
 Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#wildwithin
 
+## Product management overview
+
+Product challenge: Make free-time discovery easier
+My contribution: Independent product discovery & UX design
+Key decision: Mood-based and open-plan discovery
+Outcome: Iterated prototype · 6 usability testers
+
+What we learned: Interviews surfaced decision fatigue and emotional relevance; prototype feedback indicated that people wanted to browse and create their own activities.
+Product decision: Make mood optional and support open plans and hosting in the prototype, while keeping the experience flexible.
+What I would prioritise next (retrospective recommendation, not completed work): Test the core discovery proposition with real activity data before building the full social ecosystem. Compare recommendation relevance, time to decision and repeat use.
+
 Topic: Mood-based activity discovery
 Patricia's contribution: Independent product discovery and UX design
 Project status: Iterated prototype and MVP feature plan
@@ -1292,6 +1347,17 @@ Source: my original WildWithin research and case study materials, May–June 202
 # Time’s Up!
 
 Source: https://patialonso.github.io/P-Alonso-Creates-Website/portfolio.html#timesup
+
+## Product management overview
+
+Product challenge: Interrupt automatic scrolling without guilt
+Contribution: Team lean discovery & product strategy
+Key decision: A supportive pause, not stricter limits
+Outcome: Clickable prototype · business model proposed
+
+What we learned: Five discovery interviews and two validation interviews highlighted fatigue, comparison and the effort required to switch activities. A simulated concept test explored interruption timing and friction.
+Product decision: Design a brief check-in and optional reset, with success measures focused on behaviour rather than clicks.
+What I would prioritise next (retrospective recommendation, not completed work): Validate platform permissions and test the core interruption in a small real-world pilot before investing in rewards or partnerships. Track opt-out, session length and perceived autonomy.
 
 Topic: Digital well-being and product strategy
 Patricia's contribution: Team project; individual responsibilities not separately attributed
