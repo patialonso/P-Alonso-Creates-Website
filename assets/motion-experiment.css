@@ -1,0 +1,58 @@
+/* Alonso Creates — motion experiment. No new palette, copy or layout.
+   All content is visible without JavaScript; motion is progressive enhancement. */
+@media (prefers-reduced-motion:no-preference){
+  @keyframes sketch-settle{
+    from{translate:0 12px;opacity:.76}
+    to{translate:0 0;opacity:1}
+  }
+  @keyframes sketch-photo-settle{
+    from{translate:0 16px;rotate:-2deg;opacity:.65}
+    to{translate:0 0;rotate:0deg;opacity:1}
+  }
+  @keyframes sketch-ink{
+    from{stroke-dashoffset:1}
+    to{stroke-dashoffset:0}
+  }
+  @keyframes sketch-note-ink{
+    from{scale:.12 1;opacity:.35}
+    to{scale:1 1;opacity:1}
+  }
+  @keyframes sketch-case-enter{
+    from{translate:0 8px;opacity:.86}
+    to{translate:0 0;opacity:1}
+  }
+  #homePage.motion-welcome .home-copy{animation:sketch-settle .68s cubic-bezier(.2,.7,.25,1) both}
+  #homePage.motion-welcome .float-photo{animation:sketch-photo-settle .75s cubic-bezier(.2,.7,.25,1) both;animation-delay:var(--motion-delay,0ms)}
+  #homePage.motion-welcome .hello-dock{animation:sketch-settle .58s .25s cubic-bezier(.2,.7,.25,1) both}
+  #homeHeading em{position:relative}
+  .motion-signature-line{position:absolute;left:2%;bottom:-.08em;width:96%;height:.18em;overflow:visible;pointer-events:none;color:var(--terra,#a45f52)}
+  .motion-signature-line path,.motion-doodle path{stroke-dasharray:1;stroke-dashoffset:0}
+  #homePage.motion-welcome .motion-signature-line path{animation:sketch-ink .65s .28s ease-out both}
+  #aboutPage.motion-enter .board .intro{animation:sketch-settle .48s ease-out both}
+  #aboutPage .note .arrow{transition:translate .24s ease}
+  #aboutPage .note:hover .arrow,#aboutPage .note:focus-visible .arrow,#aboutPage .note[aria-pressed=true] .arrow{translate:3px 0}
+  #aboutPage .note h2{position:relative}
+  #aboutPage .note h2::after{content:"";position:absolute;left:0;bottom:-4px;width:40px;height:2px;background:var(--terra,#a45f52);border-radius:50%;transform:rotate(-2deg);transform-origin:left center;opacity:0;pointer-events:none}
+  #aboutPage .note[aria-pressed=true] h2::after{animation:sketch-note-ink .4s ease-out both}
+  #work.motion-enter .intro{animation:sketch-settle .45s ease-out both}
+  #work .project .cover{transition:translate .4s cubic-bezier(.2,.7,.25,1),rotate .4s cubic-bezier(.2,.7,.25,1),box-shadow .4s ease}
+  #work .project .overline{transition:transform .35s cubic-bezier(.2,.7,.25,1)}
+  #work .project .round{transition:translate .25s ease,background .2s,color .2s}
+  #work .project:focus-within .cover{translate:0 -4px;rotate:-.3deg;box-shadow:0 11px 22px #0041341c}
+  #work .project:focus-within .overline{transform:rotate(0deg)}
+  #work .project:focus-within .round{translate:3px 0}
+  #work .project:focus-within .motion-doodle path{animation:sketch-ink .6s ease-out both}
+  .case.motion-enter .case-heading,.case.motion-enter .case-hero{animation:sketch-case-enter .42s ease-out both}
+  .case .motion-evidence-in{animation:sketch-case-enter .38s ease-out both}
+}
+.motion-doodle{display:inline-block;width:.65em;height:.65em;margin-left:.16em;vertical-align:.12em;color:var(--terra-deep,#934d40);opacity:.85;pointer-events:none;overflow:visible}
+@media (prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
+  #work .project:hover .cover{translate:0 -4px;rotate:-.3deg;box-shadow:0 11px 22px #0041341c}
+  #work .project:hover .overline{transform:rotate(0deg)}
+  #work .project:hover .round{translate:3px 0}
+  #work .project:hover .motion-doodle path{animation:sketch-ink .6s ease-out both}
+}
+@media (prefers-reduced-motion:reduce){
+  .motion-signature-line path,.motion-doodle path{stroke-dashoffset:0!important}
+  .motion-welcome,.motion-enter,.motion-evidence-in{animation:none!important}
+}
