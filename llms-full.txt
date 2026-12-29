@@ -326,7 +326,7 @@ Original team journey map | Ideation
 
 ### Visitor research and concept selection
 
-The brief was not simply to put conversational AI into the Rijksmuseum. It was to identify when digital support genuinely adds value in front of an artwork. During an in-situ bodystorming session on 12 October 2026, the team compared a guided audio tour with role-play from two provisional visitor perspectives. The observations were exploratory, not evidence from external visitors.
+We wanted to find out when digital support is useful to visitors standing in front of an artwork, instead of starting with conversational AI. During an in-situ bodystorming session on 12 October 2026, the team compared a guided audio tour with role-play from two provisional visitor perspectives. The observations were exploratory, not evidence from external visitors.
 Two visitors. Two perspectives.
 
 #### Meet Pepe & Pepa.
@@ -368,7 +368,7 @@ Design principle
 
 #### Guide, don't dictate.
 
-Give visitors meaningful options without taking over their attention.
+Give visitors options without distracting them from the art.
 
 Paper prototype | Original deliverable
 
@@ -497,7 +497,7 @@ This is a speculative HCI research prototype, not an actual space mission, opera
 
 ### Designing for low visibility
 
-Our initial proposal focused on visual impairment. An exploratory interview with a person with visual impairment challenged the assumption that adding information necessarily improves accessibility. Excessive spoken feedback can itself be distracting, and meaningful accessibility work requires ongoing participation by intended users.
+Our initial proposal focused on visual impairment. An exploratory interview with a person with visual impairment challenged the assumption that adding information necessarily improves accessibility. Excessive spoken feedback can itself be distracting, and improving accessibility requires continued input from the people who will use the system.
 Where we started
 
 #### Vibration as a replacement.
@@ -512,15 +512,15 @@ Low-visibility work became the target scenario. Vision, audio and displays remai
 
 #### Stay quiet by default
 
-Filter information rather than constantly announcing events.
+Only announce events when they are relevant.
 
 #### Preserve the signal
 
-Let the wearer feel the original vibration rather than only receiving a predicted label.
+Let the wearer feel the original vibration as well as receive a predicted label.
 
 #### Calibrate trust
 
-Communicate meaningful uncertainty rather than encouraging blind reliance on an automated interpretation.
+Make uncertainty clear so the wearer can decide whether to trust a prediction.
 
 Design insights from a single exploratory interview, not validation of accessibility for a specific population. The intended real-world wearer was not tested.
 
@@ -625,13 +625,13 @@ Original 22-second experiment illustration · Moderator-led test · Claude-assis
 9 / 20 correct labels rejected
 1 tester in experiment 2
 
-The second experiment revealed a trade-off: raw vibration could help a person question a wrong interpretation, but correct classifications were sometimes doubted too. The design therefore retains the raw signal and proposes meaningful confidence communication for semantic feedback. Confidence framing itself still needs validation.
+The second experiment revealed a trade-off: raw vibration could help a person question a wrong interpretation, but correct classifications were sometimes doubted too. The design therefore retains the raw signal and proposes showing how confident the system is in its interpretation. Confidence framing itself still needs validation.
 
 The final slides report 2 of 3 incorrect labels caught and 9 of 20 correct labels rejected. We retain those reported denominators rather than implying all trials were accounted for. Sound leakage through the room also prevented a purely tactile interpretation of the results.
 
 ### Limitations and future work
 
-The most important outcome was not a particular accuracy figure. It was recognising the limitations of replacing human judgement with a machine-generated interpretation. Vibration offers an immediate signal, while semantic feedback can help explain harder-to-recognise events. Together they create an opportunity for trust calibration, not an automatic guarantee of safety.
+The experiments helped us understand the limits of relying on machine-generated interpretations. Vibration offers an immediate signal, while semantic feedback can help explain harder-to-recognise events. Together they create an opportunity for trust calibration, not an automatic guarantee of safety.
 01 · Sensing
 
 #### Test real transmitted vibration.
@@ -679,7 +679,7 @@ Case study
 
 ## Tempo
 
-As a runner with a background in data analytics, I was particularly excited about this project. Our team built a website that presents the same running data differently depending on who is using it.
+As a runner with a background in data analytics, I was excited to work on this project. Our team built a website that presents the same running data differently depending on who is using it.
 Open live Tempo website > Explore Figma > View GitHub repository >
 
 Project at a glance My contribution Website design, personas & report review
@@ -731,7 +731,7 @@ Design trade-off
 Simple, interpretable representations before complex physiological analysis. New athletes need ten runs for the current model to label their pattern.
 
 Mark uses Advanced for pace and HR response; Sophie and Dr. Ahmed share Professional, interpreting collective and individual records for coaching and physiological monitoring respectively.
-Glushko’s six questions | An organising system, not just a dashboard
+Glushko’s six questions | The organising system
 What: workouts, athletes and telemetry. Why: make records comparable and actionable. How much: derived features and coarse labels, with detail on demand. When: capture at recording, clean and label on ingestion, reorganise at interaction. By whom: athletes, devices, curators, team and algorithms. Where: sensor, processing environment, GitHub-hosted resources and browser.
 Data bias and privacy
 The original dataset is over 90% male and 84% European, including 22% from Denmark. This limits generalisation of physiological comparisons and may bias benchmarks. GPS combined with demographic information may also permit re-identification; avoid treating anonymisation as absolute or displaying personal routes unnecessarily.
@@ -833,7 +833,7 @@ Present patterns through charts, summaries and different levels of detail.
 
 ### Ontology and semantic model
 
-Tempo’s ontology v2.0 models observations, derived measures and machine-generated labels. Rather than inventing all concepts from scratch, it reuses and links existing semantic standards. The ontology is documented in the project report and published at the team’s ontology URL.
+Tempo’s ontology v2.0 models observations, derived measures and machine-generated labels. It builds on existing semantic standards. The ontology is documented in the project report and published at the team’s ontology URL.
 Explore the published ontology > View repository >
 SOSA
 
@@ -849,7 +849,7 @@ Duration and distance link to the Physical Activity Ontology using rdfs:seeAlso,
 
 QUDT + XSD
 
-#### Meaningful measurements
+#### Units and data types
 
 QUDT specifies units (km/h, beats/minute, metres); XSD specifies data types. Numeric values alone are insufficient to establish meaning.
 
@@ -1020,7 +1020,7 @@ PostgreSQL institutional data; content-based matching, optional web search.
 Explain
 Show evidence, preference alignment, uncertainty and controls.
 
-The proposed stack includes Scrapy and Beautiful Soup for retrieval, Pandas for processing, PostgreSQL for storage, and scikit-learn / Sentence Transformers for content-based matching, particularly subjective experiential factors. IPEDS and official university websites would provide instrumental information; university communities could provide experiential context where authorised. A web search API could supplement missing data.
+The proposed stack includes Scrapy and Beautiful Soup for retrieval, Pandas for processing, PostgreSQL for storage, and scikit-learn / Sentence Transformers for content-based matching, especially subjective factors related to student experience. IPEDS and official university websites would provide instrumental information; university communities could provide experiential context where authorised. A web search API could supplement missing data.
 Why separate the recommender and LLM?
 The LLM is proposed for preference elicitation and conversational explanation. A separate content-based recommendation layer is intended to make matching more consistent and easier to inspect than unconstrained LLM-generated recommendations. This is a proposed architecture, not a deployed system.
 The two black boxes problem
@@ -1058,7 +1058,7 @@ Contestability
 
 #### What if the AI is wrong?
 
-Ask AI why, report inaccurate information, provide feedback and change preferences. A recommendation is revisable rather than a final answer.
+Ask AI why, report inaccurate information, provide feedback and change preferences. Students can revisit and change a recommendation.
 
 Human oversight
 
@@ -1164,7 +1164,7 @@ The initial target audience was adults aged 18–35 who value spontaneity, balan
 
 ### User research and findings
 
-I interviewed six people about free-time routines, mood, energy, social preferences and barriers to spontaneous activities. The research used semi-structured interviews, empathy and affinity mapping, personas and competitor analysis. The sample was small, so the insights were directional rather than representative.
+I interviewed six people about free-time routines, mood, energy, social preferences and barriers to spontaneous activities. The research used semi-structured interviews, empathy and affinity mapping, personas and competitor analysis. The small sample helped identify initial patterns, but was not representative.
 Initial assumption
 
 #### Find a plan that fits the schedule.
@@ -1213,7 +1213,7 @@ Finding 01
 
 #### Let users take the initiative.
 
-Participants wanted to create activities rather than only receive suggestions. This informed the Host Your Own feature.
+Participants also wanted to create their own activities. This informed the Host Your Own feature.
 
 Finding 02
 
@@ -1268,7 +1268,7 @@ Test mood-based and open-plan discovery first. Defer the full social ecosystem u
 
 #### Move beyond Figma.
 
-Use AI-assisted coding to build a small working pilot with real activity data, explicit preferences and simple feedback. Learn the underlying technical choices rather than relying on generated outputs blindly.
+Use AI-assisted coding to build a small working pilot with real activity data, explicit preferences and simple feedback. Understand the code and technical decisions behind the AI-generated output.
 
 03 | Design & trust
 
@@ -1322,12 +1322,12 @@ Explore the case Meet Sara Discovery & positioning Lean validation Product mecha
 
 Meet Sara · Original AI-generated scenario film · Spanish
 
-Sara, a fictional persona, comes home tired and opens social media to switch off. What starts as a short break becomes an extended session of comparison and self-criticism. Our starting challenge was youth mental well-being; the team narrowed it to an everyday moment where a product could offer a small, meaningful intervention.
+Sara, a fictional persona, comes home tired and opens social media to switch off. What starts as a short break becomes an extended session of comparison and self-criticism. Our starting challenge was youth mental well-being; the team narrowed it to an everyday moment where a product could offer a brief intervention.
 Product question
 
 #### How might we interrupt automatic scrolling without adding guilt?
 
-Help users make a conscious choice, rather than imposing another rule.
+Help users decide for themselves when to stop scrolling.
 
 ### Research and positioning
 
@@ -1346,7 +1346,7 @@ Positioning hypothesis
 
 #### Support rather than punish.
 
-Our original comparison considered Opal, Touch Grass, Forest and Screen Time. The concept sought to differentiate through emotional check-ins and brief alternatives, not simply stricter limits.
+Our original comparison considered Opal, Touch Grass, Forest and Screen Time. We proposed emotional check-ins and short alternative activities instead of stricter limits.
 
 Research synthesis · Original team artefact (Spanish) · Click to enlarge
 
@@ -1403,7 +1403,7 @@ This is an interaction prototype, not an implemented screen blocker. Platform pe
 
 ### Product and business strategy
 
-We proposed four groups of metrics so that the product could be judged on meaningful behaviour rather than clicks. These are planning measures and have not been collected in a live product.
+We proposed four groups of metrics to evaluate behaviour beyond clicks. These are planning measures and have not been collected in a live product.
 Acquisition
 
 #### Reach and onboard
